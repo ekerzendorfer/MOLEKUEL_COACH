@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#115e59" />
+    </linearGradient>
+    <radialGradient id="cAtom" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="45%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </radialGradient>
+    <radialGradient id="oAtom" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fca5a5" />
+      <stop offset="50%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#991b1b" />
+    </radialGradient>
+    <radialGradient id="nAtom" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#93c5fd" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </radialGradient>
+    <radialGradient id="lpLobe" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.58" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Bonds -->
+  <line x1="256" y1="264" x2="256" y2="122" stroke="#ccfbf1" stroke-width="20" stroke-linecap="round" />
+  <line x1="256" y1="264" x2="132" y2="348" stroke="#ccfbf1" stroke-width="20" stroke-linecap="round" />
+  <line x1="256" y1="264" x2="380" y2="348" stroke="#ccfbf1" stroke-width="20" stroke-linecap="round" />
+  <!-- Top atom -->
+  <circle cx="256" cy="116" r="46" fill="url(#oAtom)" />
+  <!-- Bottom left atom -->
+  <circle cx="126" cy="354" r="44" fill="url(#nAtom)" />
+  <!-- Bottom right lone pair / atom -->
+  <circle cx="386" cy="354" r="46" fill="url(#lpLobe)" />
+  <circle cx="376" cy="350" r="7" fill="#78350f" />
+  <circle cx="398" cy="358" r="7" fill="#78350f" />
+  <!-- Central atom -->
+  <circle cx="256" cy="264" r="64" fill="url(#cAtom)" />
+</svg>

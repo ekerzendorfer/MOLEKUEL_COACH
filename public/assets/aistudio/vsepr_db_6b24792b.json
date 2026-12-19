@@ -1,0 +1,6907 @@
+{
+  "meta": {
+    "version": "1.1.0",
+    "levels": {
+      "1": "Stufe 1 – Einstieg (SEK 1 NAWI & SEK 2 Basis: SZ 2–4, Strichformel & 3D-Formen)",
+      "2": "Stufe 2 – Dipol, Organik & Ionen (Symmetrie, erste Hybridisierungen & Molekülionen)",
+      "3": "Stufe 3 – Konformation, Hybridisierung & SZ 5–6 (Ringe, σ/π-Analyse & Oktetterweiterung)"
+    },
+    "enValues": {
+      "H": 2.2,
+      "Be": 1.57,
+      "B": 2.04,
+      "C": 2.55,
+      "N": 3.04,
+      "O": 3.44,
+      "F": 3.98,
+      "P": 2.19,
+      "S": 2.58,
+      "Cl": 3.16,
+      "Br": 2.96,
+      "Xe": 2.6
+    },
+    "angleCategories": [
+      "180°",
+      "120°",
+      "< 120°",
+      "109,5°",
+      "< 109,5°",
+      "90° / 120°",
+      "90°",
+      "< 90°"
+    ],
+    "geometryCatalog": [
+      {
+        "id": "linear",
+        "name": "Linear",
+        "level": 1,
+        "idealAngle": "180°",
+        "axem": "AX₂ / AX₂E₃"
+      },
+      {
+        "id": "trigonal_planar",
+        "name": "Trigonal-planar",
+        "level": 1,
+        "idealAngle": "120°",
+        "axem": "AX₃"
+      },
+      {
+        "id": "bent",
+        "name": "Gewinkelt",
+        "level": 1,
+        "idealAngle": "< 120° / < 109,5°",
+        "axem": "AX₂E₁ / AX₂E₂"
+      },
+      {
+        "id": "tetrahedral",
+        "name": "Tetraedrisch",
+        "level": 1,
+        "idealAngle": "109,5°",
+        "axem": "AX₄"
+      },
+      {
+        "id": "trigonal_pyramidal",
+        "name": "Trigonal-pyramidal",
+        "level": 1,
+        "idealAngle": "< 109,5°",
+        "axem": "AX₃E₁"
+      },
+      {
+        "id": "trigonal_bipyramidal",
+        "name": "Trigonal-bipyramidal",
+        "level": 3,
+        "idealAngle": "90° / 120°",
+        "axem": "AX₅"
+      },
+      {
+        "id": "seesaw",
+        "name": "Wippe (Seesaw)",
+        "level": 3,
+        "idealAngle": "< 120° / < 90°",
+        "axem": "AX₄E₁"
+      },
+      {
+        "id": "t_shaped",
+        "name": "T-förmig",
+        "level": 3,
+        "idealAngle": "< 90°",
+        "axem": "AX₃E₂"
+      },
+      {
+        "id": "octahedral",
+        "name": "Oktaedrisch",
+        "level": 3,
+        "idealAngle": "90°",
+        "axem": "AX₆"
+      },
+      {
+        "id": "square_pyramidal",
+        "name": "Quadratisch-pyramidal",
+        "level": 3,
+        "idealAngle": "< 90°",
+        "axem": "AX₅E₁"
+      },
+      {
+        "id": "square_planar",
+        "name": "Quadratisch-planar",
+        "level": 3,
+        "idealAngle": "90°",
+        "axem": "AX₄E₂"
+      }
+    ]
+  },
+  "molecules": [
+    {
+      "id": "becl2",
+      "level": 1,
+      "name": "Berylliumchlorid",
+      "formula": "BeCl₂",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "dipol"
+      ],
+      "lewisSummary": "Cl−Be−Cl (Gasphase)",
+      "conformation": null,
+      "focusAtomId": "be1",
+      "focusLabel": null,
+      "axem": {
+        "x": 2,
+        "e": 0,
+        "stericNumber": 2,
+        "code": "AX2"
+      },
+      "electronGeometry": "linear",
+      "molecularGeometryId": "linear",
+      "molecularGeometryName": "Linear",
+      "idealAngle": "180°",
+      "realAngle": "180°",
+      "angleCategory": "180°",
+      "angleAtoms": [
+        "cl1",
+        "be1",
+        "cl2"
+      ],
+      "hybridization": "sp",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(Be–Cl) = 1,6",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Die Be–Cl-Bindungen sind stark polar, zeigen aber genau entgegengesetzt (180°) → Gesamtdipol = 0!"
+      },
+      "atoms": [
+        {
+          "id": "be1",
+          "el": "Be",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": -1.75,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "cl2",
+          "el": "Cl",
+          "x": 1.75,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "be1",
+          "to": "cl1",
+          "type": "single"
+        },
+        {
+          "from": "be1",
+          "to": "cl2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Be hat 2 Valenzelektronen → 2 Bindungen, 0 freie Elektronenpaare am Be (AX₂).",
+      "diagnosis": "Zwei Elektronengruppen stoßen sich maximal ab → 180° linear.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "Be",
+        "ligandElements": [
+          "Cl",
+          "Cl"
+        ],
+        "ligandBonds": [
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "co2",
+      "level": 1,
+      "name": "Kohlenstoffdioxid",
+      "formula": "CO₂",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "O=C=O",
+      "conformation": null,
+      "focusAtomId": "c1",
+      "focusLabel": null,
+      "axem": {
+        "x": 2,
+        "e": 0,
+        "stericNumber": 2,
+        "code": "AX2"
+      },
+      "electronGeometry": "linear",
+      "molecularGeometryId": "linear",
+      "molecularGeometryName": "Linear",
+      "idealAngle": "180°",
+      "realAngle": "180°",
+      "angleCategory": "180°",
+      "angleAtoms": [
+        "o1",
+        "c1",
+        "o2"
+      ],
+      "hybridization": "sp",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 2
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(C–O) = 0,9",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Jede C=O-Bindung ist stark polar, aber bei 180° heben sich beide Teil-Dipole exakt auf → unpolar!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": -1.16,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "o2",
+          "el": "O",
+          "x": 1.16,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "o1",
+          "type": "double"
+        },
+        {
+          "from": "c1",
+          "to": "o2",
+          "type": "double"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Im VSEPR-Modell zählt jede Doppelbindung wie EINE einzige Elektronengruppe → AX₂ (SZ 2)!",
+      "diagnosis": "Doppelbindungs-Falle gemeistert: 2 Doppelbindungen + 0 freie EP am C → linear (180°), sp-hybridisiert.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "O",
+          "O"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "double"
+          },
+          {
+            "el": "O",
+            "bondType": "double"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "hcn",
+      "level": 1,
+      "name": "Cyanwasserstoff (Blausäure)",
+      "formula": "HCN",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H−C≡N|",
+      "conformation": null,
+      "focusAtomId": "c1",
+      "focusLabel": "Zentral-C",
+      "axem": {
+        "x": 2,
+        "e": 0,
+        "stericNumber": 2,
+        "code": "AX2"
+      },
+      "electronGeometry": "linear",
+      "molecularGeometryId": "linear",
+      "molecularGeometryName": "Linear",
+      "idealAngle": "180°",
+      "realAngle": "180°",
+      "angleCategory": "180°",
+      "angleAtoms": [
+        "h1",
+        "c1",
+        "n1"
+      ],
+      "hybridization": "sp",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 2
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(C–N) = 0,5",
+        "netVector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Linear, aber asymmetrisch (H links, elektronegatives N rechts) → starkes Dipolmolekül!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.027,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -1.097,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "n1",
+          "el": "N",
+          "x": 1.123,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "n1",
+          "type": "triple"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "n1",
+          "dx": 1.0,
+          "dy": 0.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Am C sitzen 1 Einfach- und 1 Dreifachbindung → 2 Elektronengruppen (AX₂), 0 freie EP am C.",
+      "diagnosis": "Auch eine Dreifachbindung zählt räumlich als 1 Elektronengruppe → 180° linear, sp (2 σ + 2 π).",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "H",
+          "N"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "N",
+            "bondType": "triple"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "bf3",
+      "level": 1,
+      "name": "Bortrifluorid",
+      "formula": "BF₃",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "dipol"
+      ],
+      "lewisSummary": "F−B(F)−F (Elektronenmangel)",
+      "conformation": null,
+      "focusAtomId": "b1",
+      "focusLabel": null,
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "120°",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "f1",
+        "b1",
+        "f2"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(B–F) = 1,9",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Extrem polare B–F-Bindungen, aber im symmetrischen 120°-Dreieck heben sich alle drei Pfeile exakt auf!"
+      },
+      "atoms": [
+        {
+          "id": "b1",
+          "el": "B",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f1",
+          "el": "F",
+          "x": 0.0,
+          "y": 1.31,
+          "z": 0.0
+        },
+        {
+          "id": "f2",
+          "el": "F",
+          "x": -1.134,
+          "y": -0.655,
+          "z": 0.0
+        },
+        {
+          "id": "f3",
+          "el": "F",
+          "x": 1.134,
+          "y": -0.655,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "b1",
+          "to": "f1",
+          "type": "single"
+        },
+        {
+          "from": "b1",
+          "to": "f2",
+          "type": "single"
+        },
+        {
+          "from": "b1",
+          "to": "f3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Bor (III. HG) hat 3 Valenzelektronen → 3 Bindungen, 0 freie EP (AX₃).",
+      "diagnosis": "Drei gleichwertige Elektronengruppen bilden ein völlig flaches 120°-Dreieck (trigonal-planar).",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "B",
+        "ligandElements": [
+          "F",
+          "F",
+          "F"
+        ],
+        "ligandBonds": [
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "ch2o",
+      "level": 1,
+      "name": "Methanal (Formaldehyd)",
+      "formula": "CH₂O",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₂C=O",
+      "conformation": "Planar (C₂v)",
+      "focusAtomId": "c1",
+      "focusLabel": "Carbonyl-C",
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "116,5° (H–C–H)",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "h1",
+        "c1",
+        "h2"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(C–O) = 0,9",
+        "netVector": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "explanation": "Starke Polarität der C=O-Gruppe wird durch die H-Atome nicht kompensiert → ausgeprägter Dipol zum O!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 0.0,
+          "y": -0.013,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": 0.0,
+          "y": 1.197,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.935,
+          "y": -0.592,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 0.935,
+          "y": -0.592,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "o1",
+          "type": "double"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Am C sitzen 2 C–H-Bindungen und 1 C=O-Doppelbindung → 3 Elektronengruppen (AX₃).",
+      "diagnosis": "Trigonal-planar (sp²): Die elektronenreiche C=O-Doppelbindung drückt den H–C–H-Winkel leicht auf 116,5°.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "O",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "double"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "so2",
+      "level": 1,
+      "name": "Schwefeldioxid",
+      "formula": "SO₂",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "dipol"
+      ],
+      "lewisSummary": "O=S̈=O (1 freies EP am S)",
+      "conformation": null,
+      "focusAtomId": "s1",
+      "focusLabel": null,
+      "axem": {
+        "x": 2,
+        "e": 1,
+        "stericNumber": 3,
+        "code": "AX2E1"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "bent",
+      "molecularGeometryName": "Gewinkelt",
+      "idealAngle": "120°",
+      "realAngle": "119°",
+      "angleCategory": "< 120°",
+      "angleAtoms": [
+        "o1",
+        "s1",
+        "o2"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 2
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(S–O) = 0,9",
+        "netVector": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "explanation": "Anders als CO₂ ist SO₂ durch das freie Elektronenpaar am Schwefel gewinkelt → die Dipole heben sich NICHT auf!"
+      },
+      "atoms": [
+        {
+          "id": "s1",
+          "el": "S",
+          "x": 0.0,
+          "y": 0.484,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": -1.232,
+          "y": -0.242,
+          "z": 0.0
+        },
+        {
+          "id": "o2",
+          "el": "O",
+          "x": 1.232,
+          "y": -0.242,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "s1",
+          "to": "o1",
+          "type": "double"
+        },
+        {
+          "from": "s1",
+          "to": "o2",
+          "type": "double"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "s1",
+          "dx": 0.0,
+          "dy": 1.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Schwefel (VI. HG) behält nach Bindung an 2 Sauerstoffatome 1 freies Elektronenpaar → AX₂E₁!",
+      "diagnosis": "Elektronengruppen trigonal-planar, aber das freie EP knickt das Molekül ab → gewinkelt (~119°) und polar.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "S",
+        "ligandElements": [
+          "O",
+          "O"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "double"
+          },
+          {
+            "el": "O",
+            "bondType": "double"
+          }
+        ],
+        "lonePairs": 1
+      }
+    },
+    {
+      "id": "ch4",
+      "level": 1,
+      "name": "Methan",
+      "formula": "CH₄",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H−C(H)₂−H",
+      "conformation": "Tetraeder (Td)",
+      "focusAtomId": "c1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "109,5°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "h1",
+        "c1",
+        "h2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": false,
+        "isDipole": false,
+        "category": "nonpolar_bonds",
+        "deltaEN": "ΔEN(C–H) = 0,35",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Bereits die C–H-Bindungen gelten als unpolar (ΔEN < 0,4) – zudem ist der Tetraeder perfekt symmetrisch."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.0,
+          "y": -0.0,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.0,
+          "y": 1.09,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -0.0,
+          "y": -0.363,
+          "z": 1.028
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": 0.89,
+          "y": -0.363,
+          "z": -0.514
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": -0.89,
+          "y": -0.363,
+          "z": -0.514
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h3",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h4",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "4 Einfachbindungen, 0 freie EP (AX₄) → im 3D-Raum kein 90°-Kreuz, sondern ein Tetraeder!",
+      "diagnosis": "Grundbaustein der Organik: 4 gleichwertige sp³-Bindungen mit exaktem Tetraederwinkel 109,5°.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "H",
+          "H",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "ch3cl",
+      "level": 1,
+      "name": "Chlormethan",
+      "formula": "CH₃Cl",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₃C−Cl",
+      "conformation": "Tetraedrisch (C₃v)",
+      "focusAtomId": "c1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "109,5°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "cl1",
+        "c1",
+        "h1"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(C–Cl) = 0,6",
+        "netVector": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "explanation": "Eine polare C–Cl-Bindung an einem asymmetrischen Tetraeder → klarer Gesamtdipol Richtung Chlor!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.0,
+          "y": -0.138,
+          "z": 0.0
+        },
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": -0.0,
+          "y": 1.642,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.0,
+          "y": -0.501,
+          "z": 1.028
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 0.89,
+          "y": -0.501,
+          "z": -0.514
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -0.89,
+          "y": -0.501,
+          "z": -0.514
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "cl1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "4 Bindungspartner (3× H, 1× Cl), 0 freie EP am C → AX₄ (tetraedrisch).",
+      "diagnosis": "Durch das einzelne elektronegative Chloratom entsteht aus dem unpolaren Methan ein deutliches Dipolmolekül.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "Cl",
+          "H",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "nh3",
+      "level": 1,
+      "name": "Ammoniak",
+      "formula": "NH₃",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "|NH₃ (1 freies EP am N)",
+      "conformation": null,
+      "focusAtomId": "n1",
+      "focusLabel": null,
+      "axem": {
+        "x": 3,
+        "e": 1,
+        "stericNumber": 4,
+        "code": "AX3E1"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "trigonal_pyramidal",
+      "molecularGeometryName": "Trigonal-pyramidal",
+      "idealAngle": "109,5°",
+      "realAngle": "107°",
+      "angleCategory": "< 109,5°",
+      "angleAtoms": [
+        "h1",
+        "n1",
+        "h2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(N–H) = 0,8",
+        "netVector": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "explanation": "Polare N–H-Bindungen + Pyramidenform → alle drei Pfeile zeigen schräg nach oben zum N (starker Dipol!)."
+      },
+      "atoms": [
+        {
+          "id": "n1",
+          "el": "N",
+          "x": -0.0,
+          "y": 0.282,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.0,
+          "y": -0.094,
+          "z": 0.937
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 0.812,
+          "y": -0.094,
+          "z": -0.469
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -0.812,
+          "y": -0.094,
+          "z": -0.469
+        }
+      ],
+      "bonds": [
+        {
+          "from": "n1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "h3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "n1",
+          "dx": 0.0,
+          "dy": 1.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Stickstoff (V. HG) bildet 3 Bindungen und behält 1 freies Elektronenpaar → AX₃E₁.",
+      "diagnosis": "Achtung Falle: Elektronengruppen = tetraedrisch, aber die Atome bilden eine trigonale Pyramide (107° statt 109,5°).",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "N",
+        "ligandElements": [
+          "H",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 1
+      }
+    },
+    {
+      "id": "h2o",
+      "level": 1,
+      "name": "Wasser",
+      "formula": "H₂O",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H−Ö−H (2 freie EP am O)",
+      "conformation": null,
+      "focusAtomId": "o1",
+      "focusLabel": null,
+      "axem": {
+        "x": 2,
+        "e": 2,
+        "stericNumber": 4,
+        "code": "AX2E2"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "bent",
+      "molecularGeometryName": "Gewinkelt",
+      "idealAngle": "109,5°",
+      "realAngle": "104,5°",
+      "angleCategory": "< 109,5°",
+      "angleAtoms": [
+        "h1",
+        "o1",
+        "h2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(O–H) = 1,2",
+        "netVector": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "explanation": "Stark polare O–H-Bindungen + 104,5°-Knick → sehr starkes Dipolmolekül (Grund für H-Brücken & hohen Siedepunkt!)."
+      },
+      "atoms": [
+        {
+          "id": "o1",
+          "el": "O",
+          "x": 0.0,
+          "y": 0.392,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.759,
+          "y": -0.196,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 0.759,
+          "y": -0.196,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "o1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "o1",
+          "to": "h2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "o1",
+          "dx": 0.0,
+          "dy": 0.545,
+          "dz": 0.839
+        },
+        {
+          "atomId": "o1",
+          "dx": 0.0,
+          "dy": 0.545,
+          "dz": -0.839
+        }
+      ],
+      "hint": "Sauerstoff (VI. HG): 2 Bindungen + 2 freie Elektronenpaare → AX₂E₂ (SZ 4).",
+      "diagnosis": "Zwei raumgreifende freie EP drücken den Tetraederwinkel von 109,5° kräftig auf 104,5° zusammen!",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "O",
+        "ligandElements": [
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 2
+      }
+    },
+    {
+      "id": "h2s",
+      "level": 1,
+      "name": "Schwefelwasserstoff",
+      "formula": "H₂S",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "dipol"
+      ],
+      "lewisSummary": "H−S̈−H (2 freie EP am S)",
+      "conformation": null,
+      "focusAtomId": "s1",
+      "focusLabel": null,
+      "axem": {
+        "x": 2,
+        "e": 2,
+        "stericNumber": 4,
+        "code": "AX2E2"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "bent",
+      "molecularGeometryName": "Gewinkelt",
+      "idealAngle": "109,5°",
+      "realAngle": "92°",
+      "angleCategory": "< 109,5°",
+      "angleAtoms": [
+        "h1",
+        "s1",
+        "h2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": false,
+        "isDipole": false,
+        "category": "nonpolar_bonds",
+        "deltaEN": "ΔEN(S–H) = 0,38",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Trotz gewinkelter Form ist ΔEN(S–H) ≈ 0,38 (unter 0,4) → nur minimal polar, keine H-Brücken (Gas bei Raumtemperatur!)."
+      },
+      "atoms": [
+        {
+          "id": "s1",
+          "el": "S",
+          "x": 0.0,
+          "y": 0.62,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.965,
+          "y": -0.31,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 0.965,
+          "y": -0.31,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "s1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "h2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "s1",
+          "dx": 0.0,
+          "dy": 0.545,
+          "dz": 0.839
+        },
+        {
+          "atomId": "s1",
+          "dx": 0.0,
+          "dy": 0.545,
+          "dz": -0.839
+        }
+      ],
+      "hint": "Schwefel steht direkt unter Sauerstoff (VI. HG) → ebenfalls AX₂E₂ (gewinkelt).",
+      "diagnosis": "Durch das größere S-Atom weichen die Bindungen noch stärker aus (~92°); wegen ΔEN < 0,4 aber kein ausgeprägter Dipol wie H₂O.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "S",
+        "ligandElements": [
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 2
+      }
+    },
+    {
+      "id": "nh4_plus",
+      "level": 1,
+      "name": "Ammonium-Ion",
+      "formula": "NH₄⁺",
+      "charge": 1,
+      "tags": [
+        "oktett",
+        "ion",
+        "hybridisierung"
+      ],
+      "lewisSummary": "[NH₄]⁺ (0 freie EP)",
+      "conformation": null,
+      "focusAtomId": "n1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "109,5°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "h1",
+        "n1",
+        "h2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": false,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": null,
+        "deltaEN": "ΔEN(N–H) = 0,8",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Geladenes Ion (Kation) – im Dipol-Labor werden nur elektrisch neutrale Moleküle klassifiziert."
+      },
+      "atoms": [
+        {
+          "id": "n1",
+          "el": "N",
+          "x": -0.0,
+          "y": -0.0,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.0,
+          "y": 1.02,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -0.0,
+          "y": -0.34,
+          "z": 0.962
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": 0.833,
+          "y": -0.34,
+          "z": -0.481
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": -0.833,
+          "y": -0.34,
+          "z": -0.481
+        }
+      ],
+      "bonds": [
+        {
+          "from": "n1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "h3",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "h4",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Das freie EP von NH₃ bindet ein H⁺ → jetzt 4 Bindungen und 0 freie EP (AX₄).",
+      "diagnosis": "Perfekter Tetraeder (109,5°), exakt isoelektronisch zu Methan (CH₄)!",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "N",
+        "ligandElements": [
+          "H",
+          "H",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "h3o_plus",
+      "level": 1,
+      "name": "Oxonium-Ion (Hydronium)",
+      "formula": "H₃O⁺",
+      "charge": 1,
+      "tags": [
+        "oktett",
+        "ion",
+        "hybridisierung"
+      ],
+      "lewisSummary": "[H₃O|]⁺ (1 freies EP)",
+      "conformation": null,
+      "focusAtomId": "o1",
+      "focusLabel": null,
+      "axem": {
+        "x": 3,
+        "e": 1,
+        "stericNumber": 4,
+        "code": "AX3E1"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "trigonal_pyramidal",
+      "molecularGeometryName": "Trigonal-pyramidal",
+      "idealAngle": "109,5°",
+      "realAngle": "107°",
+      "angleCategory": "< 109,5°",
+      "angleAtoms": [
+        "h1",
+        "o1",
+        "h2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": false,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": null,
+        "deltaEN": "ΔEN(O–H) = 1,2",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Geladenes Ion (Kation) – im Dipol-Labor werden nur neutrale Moleküle verglichen."
+      },
+      "atoms": [
+        {
+          "id": "o1",
+          "el": "O",
+          "x": -0.0,
+          "y": 0.273,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.0,
+          "y": -0.091,
+          "z": 0.91
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 0.788,
+          "y": -0.091,
+          "z": -0.455
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -0.788,
+          "y": -0.091,
+          "z": -0.455
+        }
+      ],
+      "bonds": [
+        {
+          "from": "o1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "o1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "o1",
+          "to": "h3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "o1",
+          "dx": 0.0,
+          "dy": 1.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Wasser (2 freie EP) nimmt ein H⁺ auf → 3 Bindungen + 1 verbleibendes freies EP (AX₃E₁).",
+      "diagnosis": "Trigonal-pyramidal genau wie NH₃ (beide sind isoelektronisch, 107°).",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "O",
+        "ligandElements": [
+          "H",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 1
+      }
+    },
+    {
+      "id": "ccl4",
+      "level": 2,
+      "name": "Tetrachlormethan",
+      "formula": "CCl₄",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "Cl₄C (4× C–Cl)",
+      "conformation": "Tetraeder (Td)",
+      "focusAtomId": "c1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "109,5°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "cl1",
+        "c1",
+        "cl2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(C–Cl) = 0,6",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Symmetrie-Falle Nr. 1! Alle 4 C–Cl-Bindungen sind polar, aber im exakten Tetraeder addieren sich die 4 Vektoren exakt zu NULL!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.0,
+          "y": -0.0,
+          "z": 0.0
+        },
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": -0.0,
+          "y": 1.77,
+          "z": 0.0
+        },
+        {
+          "id": "cl2",
+          "el": "Cl",
+          "x": -0.0,
+          "y": -0.59,
+          "z": 1.669
+        },
+        {
+          "id": "cl3",
+          "el": "Cl",
+          "x": 1.445,
+          "y": -0.59,
+          "z": -0.834
+        },
+        {
+          "id": "cl4",
+          "el": "Cl",
+          "x": -1.445,
+          "y": -0.59,
+          "z": -0.834
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "cl1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "cl2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "cl3",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "cl4",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "4 identische Chlor-Nachbarn am C → AX₄, perfekt symmetrischer Tetraeder.",
+      "diagnosis": "Polare Bindungen bedeuten NICHT automatisch Dipolmolekül: CCl₄ ist unpolar und mischt sich nicht mit Wasser.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl"
+        ],
+        "ligandBonds": [
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "chcl3",
+      "level": 2,
+      "name": "Trichlormethan (Chloroform)",
+      "formula": "CHCl₃",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "HCCl₃",
+      "conformation": "Tetraedrisch (C₃v)",
+      "focusAtomId": "c1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "110°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "cl1",
+        "c1",
+        "cl2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(C–Cl) = 0,6",
+        "netVector": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "explanation": "Drei polare C–Cl-Bindungen ziehen nach unten, das H oben kann sie nicht ausgleichen → Dipolmolekül!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.0,
+          "y": 0.136,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.0,
+          "y": 1.226,
+          "z": 0.0
+        },
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": -0.0,
+          "y": -0.454,
+          "z": 1.669
+        },
+        {
+          "id": "cl2",
+          "el": "Cl",
+          "x": 1.445,
+          "y": -0.454,
+          "z": -0.834
+        },
+        {
+          "id": "cl3",
+          "el": "Cl",
+          "x": -1.445,
+          "y": -0.454,
+          "z": -0.834
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "cl1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "cl2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "cl3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "4 Bindungspartner (1× H, 3× Cl), 0 freie EP → AX₄ (tetraedrisch, aber asymmetrisch).",
+      "diagnosis": "Sobald ein Cl in CCl₄ durch H ersetzt wird, geht die Vollsymmetrie verloren → Chloroform ist ein Dipol.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "H",
+          "Cl",
+          "Cl",
+          "Cl"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "ch2cl2",
+      "level": 2,
+      "name": "Dichlormethan",
+      "formula": "CH₂Cl₂",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₂CCl₂",
+      "conformation": "Tetraedrisch (C₂v)",
+      "focusAtomId": "c1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "111,8° (Cl–C–Cl)",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "cl1",
+        "c1",
+        "cl2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(C–Cl) = 0,6",
+        "netVector": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "explanation": "2D-Tafel-Falle geknackt! Auf Papier wirken zwei Cl oft gegenüberliegend – im 3D-Tetraeder liegen sie immer im 109,5°-Winkel → Dipol!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 0.0,
+          "y": 0.157,
+          "z": 0.0
+        },
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": -1.445,
+          "y": -0.865,
+          "z": 0.0
+        },
+        {
+          "id": "cl2",
+          "el": "Cl",
+          "x": 1.445,
+          "y": -0.865,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": 0.0,
+          "y": 0.786,
+          "z": 0.89
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 0.0,
+          "y": 0.786,
+          "z": -0.89
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "cl1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "cl2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Drehe das Molekül! Im Tetraeder sind ALLE Ecken zueinander benachbart – es gibt kein 'trans-CH₂Cl₂'.",
+      "diagnosis": "Klassischer 3D-Aha-Effekt: Jede Kombination zweier Cl-Atome im Tetraeder erzeugt denselben Gesamtdipol!",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "Cl",
+          "Cl",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "nf3",
+      "level": 2,
+      "name": "Stickstofftrifluorid",
+      "formula": "NF₃",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "|NF₃ (1 freies EP am N)",
+      "conformation": null,
+      "focusAtomId": "n1",
+      "focusLabel": null,
+      "axem": {
+        "x": 3,
+        "e": 1,
+        "stericNumber": 4,
+        "code": "AX3E1"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "trigonal_pyramidal",
+      "molecularGeometryName": "Trigonal-pyramidal",
+      "idealAngle": "109,5°",
+      "realAngle": "102,3°",
+      "angleCategory": "< 109,5°",
+      "angleAtoms": [
+        "f1",
+        "n1",
+        "f2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(N–F) = 0,9",
+        "netVector": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "explanation": "Im Gegensatz zum flachen BF₃ ist NF₃ pyramidal → die N–F-Dipole zeigen schräg nach unten (schwacher Gesamtdipol)."
+      },
+      "atoms": [
+        {
+          "id": "n1",
+          "el": "N",
+          "x": -0.0,
+          "y": 0.449,
+          "z": 0.0
+        },
+        {
+          "id": "f1",
+          "el": "F",
+          "x": -0.0,
+          "y": -0.15,
+          "z": 1.232
+        },
+        {
+          "id": "f2",
+          "el": "F",
+          "x": 1.067,
+          "y": -0.15,
+          "z": -0.616
+        },
+        {
+          "id": "f3",
+          "el": "F",
+          "x": -1.067,
+          "y": -0.15,
+          "z": -0.616
+        }
+      ],
+      "bonds": [
+        {
+          "from": "n1",
+          "to": "f1",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "f2",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "f3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "n1",
+          "dx": 0.0,
+          "dy": 1.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Kontrast zu BF₃: Stickstoff (V. HG) besitzt zusätzlich 1 freies Elektronenpaar → AX₃E₁!",
+      "diagnosis": "Elektronegatives Fluor zieht Bindungselektronen weg → das freie EP drückt den Winkel sogar auf 102,3° zusammen.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "N",
+        "ligandElements": [
+          "F",
+          "F",
+          "F"
+        ],
+        "ligandBonds": [
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 1
+      }
+    },
+    {
+      "id": "co3_2minus",
+      "level": 2,
+      "name": "Carbonat-Ion",
+      "formula": "CO₃²⁻",
+      "charge": -2,
+      "tags": [
+        "oktett",
+        "ion",
+        "hybridisierung"
+      ],
+      "lewisSummary": "[CO₃]²⁻ (Mesomerie, 0 freie EP am C)",
+      "conformation": "Planar (D₃h)",
+      "focusAtomId": "c1",
+      "focusLabel": null,
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "120°",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "o1",
+        "c1",
+        "o2"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": false,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": null,
+        "deltaEN": "ΔEN(C–O) = 0,9",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Anion mit 2− Gesamtladung (Brücke zum SALZ-COACH); alle drei C–O-Bindungen sind durch Mesomerie exakt gleich lang."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": 0.0,
+          "y": 1.29,
+          "z": 0.0
+        },
+        {
+          "id": "o2",
+          "el": "O",
+          "x": -1.117,
+          "y": -0.645,
+          "z": 0.0
+        },
+        {
+          "id": "o3",
+          "el": "O",
+          "x": 1.117,
+          "y": -0.645,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "o1",
+          "type": "aromatic"
+        },
+        {
+          "from": "c1",
+          "to": "o2",
+          "type": "aromatic"
+        },
+        {
+          "from": "c1",
+          "to": "o3",
+          "type": "aromatic"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Am C hängen 3 Sauerstoffatome (Mesomerie), 0 freie EP → AX₃.",
+      "diagnosis": "Trigonal-planar (120°, sp²): Durch Delokalisierung des π-Elektronenpaars haben alle 3 Bindungen Ordnung 1⅓.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "O",
+          "O",
+          "O"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "no3_minus",
+      "level": 2,
+      "name": "Nitrat-Ion",
+      "formula": "NO₃⁻",
+      "charge": -1,
+      "tags": [
+        "oktett",
+        "ion",
+        "hybridisierung"
+      ],
+      "lewisSummary": "[NO₃]⁻ (Mesomerie, 0 freie EP am N)",
+      "conformation": "Planar (D₃h)",
+      "focusAtomId": "n1",
+      "focusLabel": null,
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "120°",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "o1",
+        "n1",
+        "o2"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": false,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": null,
+        "deltaEN": "ΔEN(N–O) = 0,4",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Anion mit 1− Ladung (Brücke zum SALZ-COACH) – isoelektronisch zum Carbonat-Ion."
+      },
+      "atoms": [
+        {
+          "id": "n1",
+          "el": "N",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": 0.0,
+          "y": 1.24,
+          "z": 0.0
+        },
+        {
+          "id": "o2",
+          "el": "O",
+          "x": -1.074,
+          "y": -0.62,
+          "z": 0.0
+        },
+        {
+          "id": "o3",
+          "el": "O",
+          "x": 1.074,
+          "y": -0.62,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "n1",
+          "to": "o1",
+          "type": "aromatic"
+        },
+        {
+          "from": "n1",
+          "to": "o2",
+          "type": "aromatic"
+        },
+        {
+          "from": "n1",
+          "to": "o3",
+          "type": "aromatic"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Stickstoff bindet 3 Sauerstoffatome ohne freies Elektronenpaar am N → AX₃ (wie CO₃²⁻).",
+      "diagnosis": "Komplett flaches 120°-Dreieck (sp²), alle drei N–O-Bindungen durch Mesomerie identisch.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "N",
+        "ligandElements": [
+          "O",
+          "O",
+          "O"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "so4_2minus",
+      "level": 2,
+      "name": "Sulfat-Ion",
+      "formula": "SO₄²⁻",
+      "charge": -2,
+      "tags": [
+        "oktett",
+        "ion",
+        "hybridisierung"
+      ],
+      "lewisSummary": "[SO₄]²⁻ (4× S–O, 0 freie EP am S)",
+      "conformation": "Tetraeder (Td)",
+      "focusAtomId": "s1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "109,5°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "o1",
+        "s1",
+        "o2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": false,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": null,
+        "deltaEN": "ΔEN(S–O) = 0,9",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Zweifach negativ geladenes Säurerest-Ion (Brücke zum SALZ-COACH)."
+      },
+      "atoms": [
+        {
+          "id": "s1",
+          "el": "S",
+          "x": -0.0,
+          "y": -0.0,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": -0.0,
+          "y": 1.49,
+          "z": 0.0
+        },
+        {
+          "id": "o2",
+          "el": "O",
+          "x": -0.0,
+          "y": -0.497,
+          "z": 1.405
+        },
+        {
+          "id": "o3",
+          "el": "O",
+          "x": 1.217,
+          "y": -0.497,
+          "z": -0.702
+        },
+        {
+          "id": "o4",
+          "el": "O",
+          "x": -1.217,
+          "y": -0.497,
+          "z": -0.702
+        }
+      ],
+      "bonds": [
+        {
+          "from": "s1",
+          "to": "o1",
+          "type": "aromatic"
+        },
+        {
+          "from": "s1",
+          "to": "o2",
+          "type": "aromatic"
+        },
+        {
+          "from": "s1",
+          "to": "o3",
+          "type": "aromatic"
+        },
+        {
+          "from": "s1",
+          "to": "o4",
+          "type": "aromatic"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "4 Sauerstoffatome um das Zentralatom Schwefel, 0 freie EP am S → AX₄ (Tetraeder!).",
+      "diagnosis": "Wichtiger Aha-Effekt aus dem SALZ-COACH: Sulfat ist kein flaches 90°-Kreuz, sondern ein 109,5°-Tetraeder.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "S",
+        "ligandElements": [
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "po4_3minus",
+      "level": 2,
+      "name": "Phosphat-Ion",
+      "formula": "PO₄³⁻",
+      "charge": -3,
+      "tags": [
+        "oktett",
+        "ion",
+        "hybridisierung"
+      ],
+      "lewisSummary": "[PO₄]³⁻ (4× P–O, 0 freie EP am P)",
+      "conformation": "Tetraeder (Td)",
+      "focusAtomId": "p1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "109,5°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "o1",
+        "p1",
+        "o2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": false,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": null,
+        "deltaEN": "ΔEN(P–O) = 1,25",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Dreifach negativ geladenes Ion (Baustein von DNA-Rückgrat, ATP und Salzen)."
+      },
+      "atoms": [
+        {
+          "id": "p1",
+          "el": "P",
+          "x": -0.0,
+          "y": -0.0,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": -0.0,
+          "y": 1.54,
+          "z": 0.0
+        },
+        {
+          "id": "o2",
+          "el": "O",
+          "x": -0.0,
+          "y": -0.513,
+          "z": 1.452
+        },
+        {
+          "id": "o3",
+          "el": "O",
+          "x": 1.257,
+          "y": -0.513,
+          "z": -0.726
+        },
+        {
+          "id": "o4",
+          "el": "O",
+          "x": -1.257,
+          "y": -0.513,
+          "z": -0.726
+        }
+      ],
+      "bonds": [
+        {
+          "from": "p1",
+          "to": "o1",
+          "type": "aromatic"
+        },
+        {
+          "from": "p1",
+          "to": "o2",
+          "type": "aromatic"
+        },
+        {
+          "from": "p1",
+          "to": "o3",
+          "type": "aromatic"
+        },
+        {
+          "from": "p1",
+          "to": "o4",
+          "type": "aromatic"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "4 gleichwertige Sauerstoff-Nachbarn am Phosphor, 0 freie EP → AX₄.",
+      "diagnosis": "Symmetrischer 109,5°-Tetraeder – genau wie Sulfat und Methan.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "P",
+        "ligandElements": [
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "O",
+            "bondType": "aromatic"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "ethan",
+      "level": 2,
+      "name": "Ethan",
+      "formula": "C₂H₆",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₃C−CH₃ (gestaffelt)",
+      "conformation": "Gestaffelte Konformation (D₃d, 60°-Lücke)",
+      "focusAtomId": "c1",
+      "focusLabel": "C-1 (Methyl-C)",
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "109,5°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "c2",
+        "c1",
+        "h1"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": false,
+        "isDipole": false,
+        "category": "nonpolar_bonds",
+        "deltaEN": "ΔEN(C–H) = 0,35",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Reiner Kohlenwasserstoff ohne polare Bindungen und hochsymmetrisch → komplett unpolar."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.77,
+          "y": 0.0,
+          "z": -0.0
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": 0.77,
+          "y": 0.0,
+          "z": -0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -1.133,
+          "y": 1.028,
+          "z": -0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -1.133,
+          "y": -0.514,
+          "z": 0.89
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -1.133,
+          "y": -0.514,
+          "z": -0.89
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": 1.133,
+          "y": 0.514,
+          "z": -0.89
+        },
+        {
+          "id": "h5",
+          "el": "H",
+          "x": 1.133,
+          "y": -1.028,
+          "z": -0.0
+        },
+        {
+          "id": "h6",
+          "el": "H",
+          "x": 1.133,
+          "y": 0.514,
+          "z": 0.89
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h3",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h4",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h5",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h6",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Beide C-Atome haben 4 Einfachbindungen (AX₄ → sp³). Drehe entlang der C–C-Achse und sieh die gestaffelte Lücke!",
+      "diagnosis": "Stabilste Konformation: gestaffelt (60°-Torsionswinkel), ca. 12 kJ/mol günstiger als die ekliptische Form.",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "C",
+          "H",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "ethen",
+      "level": 2,
+      "name": "Ethen",
+      "formula": "C₂H₄",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₂C=CH₂",
+      "conformation": "Streng planar (D₂h, starre π-Bindung)",
+      "focusAtomId": "c1",
+      "focusLabel": "C-1 (Alken-C)",
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "120°",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "c2",
+        "c1",
+        "h1"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": false,
+        "isDipole": false,
+        "category": "nonpolar_bonds",
+        "deltaEN": "ΔEN(C–H) = 0,35",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Nur C–H- und C=C-Bindungen (unpolar) und komplett symmetrisch → kein Dipol."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.67,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": 0.67,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -1.236,
+          "y": 0.931,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -1.236,
+          "y": -0.931,
+          "z": 0.0
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": 1.236,
+          "y": 0.931,
+          "z": 0.0
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": 1.236,
+          "y": -0.931,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "double"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h3",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h4",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Drehe Ethen auf die Kante: Alle 6 Atome liegen wie auf einer Glasplatte in einer Ebene! AX₃ → sp².",
+      "diagnosis": "Jedes C bildet 3 σ-Bindungen (sp²) und 1 π-Bindung – die π-Bindung blockiert die freie Drehbarkeit (Grund für E/Z-Isomerie!).",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "C",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "double"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "ethin",
+      "level": 2,
+      "name": "Ethin (Acetylen)",
+      "formula": "C₂H₂",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H−C≡C−H",
+      "conformation": "Streng linear (D∞h)",
+      "focusAtomId": "c1",
+      "focusLabel": "C-1 (Alkin-C)",
+      "axem": {
+        "x": 2,
+        "e": 0,
+        "stericNumber": 2,
+        "code": "AX2"
+      },
+      "electronGeometry": "linear",
+      "molecularGeometryId": "linear",
+      "molecularGeometryName": "Linear",
+      "idealAngle": "180°",
+      "realAngle": "180°",
+      "angleCategory": "180°",
+      "angleAtoms": [
+        "h1",
+        "c1",
+        "c2"
+      ],
+      "hybridization": "sp",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 2
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": false,
+        "isDipole": false,
+        "category": "nonpolar_bonds",
+        "deltaEN": "ΔEN(C–H) = 0,35",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Unpolare Bindungen und symmetrischer Stab → unpolar."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.6,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": 0.6,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -1.66,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 1.66,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "triple"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Jedes C-Atom hat nur 2 Nachbarn (1× H, 1× C≡) → AX₂, linear (180°), sp-hybridisiert!",
+      "diagnosis": "Am sp-C-Atom treffen 2 σ-Bindungen (180°) und 2 senkrecht aufeinander stehende π-Bindungen zusammen.",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "C",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "triple"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "methanol",
+      "level": 2,
+      "name": "Methanol",
+      "formula": "CH₃OH",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₃C−Ö−H (2 freie EP am O)",
+      "conformation": "Gestaffelt (O–H in Lücke der CH₃-Gruppe)",
+      "focusAtomId": "o1",
+      "focusLabel": "Sauerstoffatom (−OH)",
+      "axem": {
+        "x": 2,
+        "e": 2,
+        "stericNumber": 4,
+        "code": "AX2E2"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "bent",
+      "molecularGeometryName": "Gewinkelt",
+      "idealAngle": "109,5°",
+      "realAngle": "108,5° (C–O–H)",
+      "angleCategory": "< 109,5°",
+      "angleAtoms": [
+        "c1",
+        "o1",
+        "h4"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(O–H) = 1,2",
+        "netVector": [
+          0.507,
+          0.862,
+          0.0
+        ],
+        "explanation": "Die gewinkelte OH-Gruppe mit stark polarer O–H- und C–O-Bindung macht Methanol zu einem starken Dipol (H-Brücken!)."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.342,
+          "y": 0.152,
+          "z": -0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": 1.078,
+          "y": 0.152,
+          "z": -0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.706,
+          "y": 1.179,
+          "z": -0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -0.706,
+          "y": -0.362,
+          "z": 0.89
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -0.706,
+          "y": -0.362,
+          "z": -0.89
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": 1.382,
+          "y": -0.759,
+          "z": -0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "o1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h3",
+          "type": "single"
+        },
+        {
+          "from": "o1",
+          "to": "h4",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "o1",
+          "dx": 0.333,
+          "dy": 0.471,
+          "dz": -0.816
+        },
+        {
+          "atomId": "o1",
+          "dx": 0.333,
+          "dy": 0.471,
+          "dz": 0.816
+        }
+      ],
+      "hint": "Schau auf das markierte O-Atom: 2 Bindungen (C und H) + 2 freie Elektronenpaare → AX₂E₂ wie bei Wasser!",
+      "diagnosis": "Am C-Atom herrscht Tetraeder-Geometrie (sp³), am O-Atom eine gewinkelte sp³-Struktur (~108,5°) – O–H steht gestaffelt.",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "O",
+        "ligandElements": [
+          "C",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 2
+      }
+    },
+    {
+      "id": "methylamin",
+      "level": 2,
+      "name": "Methylamin",
+      "formula": "CH₃NH₂",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₃C−NH₂ (1 freies EP am N)",
+      "conformation": "Gestaffelt (Cₛ-Symmetrie)",
+      "focusAtomId": "n1",
+      "focusLabel": "Stickstoffatom (−NH₂)",
+      "axem": {
+        "x": 3,
+        "e": 1,
+        "stericNumber": 4,
+        "code": "AX3E1"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "trigonal_pyramidal",
+      "molecularGeometryName": "Trigonal-pyramidal",
+      "idealAngle": "109,5°",
+      "realAngle": "107°",
+      "angleCategory": "< 109,5°",
+      "angleAtoms": [
+        "c1",
+        "n1",
+        "h4"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(N–H) = 0,8",
+        "netVector": [
+          0.352,
+          -0.936,
+          0.0
+        ],
+        "explanation": "Durch die pyramidale Aminogruppe und polare N–H-/C–N-Bindungen ist Methylamin ein deutlicher Dipol (wasserlöslich!)."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.559,
+          "y": -0.137,
+          "z": -0.0
+        },
+        {
+          "id": "n1",
+          "el": "N",
+          "x": 0.901,
+          "y": -0.137,
+          "z": -0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.923,
+          "y": 0.89,
+          "z": -0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -0.923,
+          "y": -0.651,
+          "z": 0.89
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -0.923,
+          "y": -0.651,
+          "z": -0.89
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": 1.213,
+          "y": 0.343,
+          "z": -0.832
+        },
+        {
+          "id": "h5",
+          "el": "H",
+          "x": 1.213,
+          "y": 0.343,
+          "z": 0.832
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "n1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h3",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "h4",
+          "type": "single"
+        },
+        {
+          "from": "n1",
+          "to": "h5",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "n1",
+          "dx": 0.309,
+          "dy": -0.951,
+          "dz": -0.0
+        }
+      ],
+      "hint": "Prüfe das markierte N-Atom: 3 Bindungen (1× C, 2× H) + 1 freies EP → AX₃E₁ (wie Ammoniak).",
+      "diagnosis": "Trigonal-pyramidal (sp³) am Stickstoff – genau diese Geometrie tritt auch an freien Aminogruppen von Aminosäuren auf.",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "N",
+        "ligandElements": [
+          "C",
+          "H",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 1
+      }
+    },
+    {
+      "id": "cis_dce",
+      "level": 2,
+      "name": "cis-1,2-Dichlorethen",
+      "formula": "C₂H₂Cl₂ (Z)",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "cis-ClHC=CHCl",
+      "conformation": "Planar (Z-Isomer, C₂v)",
+      "focusAtomId": "c1",
+      "focusLabel": "C-1 (Alken-C)",
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "122°",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "c2",
+        "c1",
+        "cl1"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(C–Cl) = 0,6",
+        "netVector": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "explanation": "Beide polaren C–Cl-Bindungen zeigen auf dieselbe Seite (oben) → die Teil-Dipole addieren sich zu einem starken Gesamtdipol!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.67,
+          "y": -0.168,
+          "z": 0.0
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": 0.67,
+          "y": -0.168,
+          "z": 0.0
+        },
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": -1.587,
+          "y": 1.299,
+          "z": 0.0
+        },
+        {
+          "id": "cl2",
+          "el": "Cl",
+          "x": 1.587,
+          "y": 1.299,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -1.182,
+          "y": -1.131,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 1.182,
+          "y": -1.131,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "double"
+        },
+        {
+          "from": "c1",
+          "to": "cl1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "cl2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Beide Cl-Atome sitzen auf derselben Seite der starren C=C-Doppelbindung (cis / Z).",
+      "diagnosis": "Starker Dipol → deshalb siedet cis-1,2-Dichlorethen (60 °C) spürbar höher als das unpolare trans-Isomer (48 °C)!",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "C",
+          "Cl",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "double"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "trans_dce",
+      "level": 2,
+      "name": "trans-1,2-Dichlorethen",
+      "formula": "C₂H₂Cl₂ (E)",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "trans-ClHC=CHCl",
+      "conformation": "Planar (E-Isomer, C₂h)",
+      "focusAtomId": "c1",
+      "focusLabel": "C-1 (Alken-C)",
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "121°",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "c2",
+        "c1",
+        "cl1"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(C–Cl) = 0,6",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Symmetrie-Gegenstück zu cis: Beide polaren C–Cl-Bindungen zeigen exakt antiparallel → Gesamtdipol = 0!"
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.67,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": 0.67,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": -1.561,
+          "y": 1.483,
+          "z": 0.0
+        },
+        {
+          "id": "cl2",
+          "el": "Cl",
+          "x": 1.561,
+          "y": -1.483,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -1.198,
+          "y": -0.953,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 1.198,
+          "y": 0.953,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "double"
+        },
+        {
+          "from": "c1",
+          "to": "cl1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "cl2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Die beiden Cl-Atome stehen punktsymmetrisch gegenüber an der starren C=C-Doppelbindung (trans / E).",
+      "diagnosis": "Gleiche Summenformel und gleiche polare Bindungen wie beim cis-Isomer – aber die 3D-Symmetrie löscht den Dipol komplett aus!",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "C",
+          "Cl",
+          "H"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "double"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "cyclohexan",
+      "level": 3,
+      "name": "Cyclohexan",
+      "formula": "C₆H₁₂",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "ring",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "6-Ring (6× CH₂, sp³)",
+      "conformation": "Sesselkonformation (D₃d, 100 % spannungsfrei)",
+      "focusAtomId": "c1",
+      "focusLabel": "Ring-C (CH₂)",
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "109,5°",
+      "angleCategory": "109,5°",
+      "angleAtoms": [
+        "c6",
+        "c1",
+        "c2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": false,
+        "isDipole": false,
+        "category": "nonpolar_bonds",
+        "deltaEN": "ΔEN(C–H) = 0,35",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Reiner, hochsymmetrischer Kohlenwasserstoff → komplett unpolar."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 1.452,
+          "y": -0.0,
+          "z": 0.257
+        },
+        {
+          "id": "ha1",
+          "el": "H",
+          "x": 1.452,
+          "y": -0.0,
+          "z": 1.347
+        },
+        {
+          "id": "he1",
+          "el": "H",
+          "x": 2.48,
+          "y": -0.0,
+          "z": -0.107
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": 0.726,
+          "y": 1.257,
+          "z": -0.257
+        },
+        {
+          "id": "ha2",
+          "el": "H",
+          "x": 0.726,
+          "y": 1.257,
+          "z": -1.347
+        },
+        {
+          "id": "he2",
+          "el": "H",
+          "x": 1.24,
+          "y": 2.147,
+          "z": 0.107
+        },
+        {
+          "id": "c3",
+          "el": "C",
+          "x": -0.726,
+          "y": 1.257,
+          "z": 0.257
+        },
+        {
+          "id": "ha3",
+          "el": "H",
+          "x": -0.726,
+          "y": 1.257,
+          "z": 1.347
+        },
+        {
+          "id": "he3",
+          "el": "H",
+          "x": -1.24,
+          "y": 2.147,
+          "z": -0.107
+        },
+        {
+          "id": "c4",
+          "el": "C",
+          "x": -1.452,
+          "y": 0.0,
+          "z": -0.257
+        },
+        {
+          "id": "ha4",
+          "el": "H",
+          "x": -1.452,
+          "y": 0.0,
+          "z": -1.347
+        },
+        {
+          "id": "he4",
+          "el": "H",
+          "x": -2.48,
+          "y": 0.0,
+          "z": 0.107
+        },
+        {
+          "id": "c5",
+          "el": "C",
+          "x": -0.726,
+          "y": -1.257,
+          "z": 0.257
+        },
+        {
+          "id": "ha5",
+          "el": "H",
+          "x": -0.726,
+          "y": -1.257,
+          "z": 1.347
+        },
+        {
+          "id": "he5",
+          "el": "H",
+          "x": -1.24,
+          "y": -2.147,
+          "z": -0.107
+        },
+        {
+          "id": "c6",
+          "el": "C",
+          "x": 0.726,
+          "y": -1.257,
+          "z": -0.257
+        },
+        {
+          "id": "ha6",
+          "el": "H",
+          "x": 0.726,
+          "y": -1.257,
+          "z": -1.347
+        },
+        {
+          "id": "he6",
+          "el": "H",
+          "x": 1.24,
+          "y": -2.147,
+          "z": 0.107
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "ha1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "he1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "ha2",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "he2",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "ha3",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "he3",
+          "type": "single"
+        },
+        {
+          "from": "c4",
+          "to": "ha4",
+          "type": "single"
+        },
+        {
+          "from": "c4",
+          "to": "he4",
+          "type": "single"
+        },
+        {
+          "from": "c5",
+          "to": "ha5",
+          "type": "single"
+        },
+        {
+          "from": "c5",
+          "to": "he5",
+          "type": "single"
+        },
+        {
+          "from": "c6",
+          "to": "ha6",
+          "type": "single"
+        },
+        {
+          "from": "c6",
+          "to": "he6",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "type": "single"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "type": "single"
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "type": "single"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Drehe Cyclohexan von der Seite! Anders als Benzen ist es NICHT flach, sondern knickt zum 'Sessel' ab (axiale & äquatoriale H).",
+      "diagnosis": "Nur in der Sesselkonformation erreichen alle 6 sp³-C-Atome den idealen Tetraederwinkel (109,5°) und alle C–H-Bindungen stehen gestaffelt!",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "H",
+          "H",
+          "C",
+          "C"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "C",
+            "bondType": "single"
+          },
+          {
+            "el": "C",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "cyclopentan",
+      "level": 3,
+      "name": "Cyclopentan",
+      "formula": "C₅H₁₀",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "ring",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "5-Ring (5× CH₂, sp³)",
+      "conformation": "Briefumschlag-Konformation (Cₛ, 1 C gefaltet)",
+      "focusAtomId": "c1",
+      "focusLabel": "Klappen-C (C-1)",
+      "axem": {
+        "x": 4,
+        "e": 0,
+        "stericNumber": 4,
+        "code": "AX4"
+      },
+      "electronGeometry": "tetraedrisch",
+      "molecularGeometryId": "tetrahedral",
+      "molecularGeometryName": "Tetraedrisch",
+      "idealAngle": "109,5°",
+      "realAngle": "~102° (Ring-Knick)",
+      "angleCategory": "< 109,5°",
+      "angleAtoms": [
+        "c5",
+        "c1",
+        "c2"
+      ],
+      "hybridization": "sp³",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 4,
+        "pi": 0
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": false,
+        "isDipole": false,
+        "category": "nonpolar_bonds",
+        "deltaEN": "ΔEN(C–H) = 0,35",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Reines Cycloalkan ohne polare Bindungen → unpolar."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 0.0,
+          "y": 1.23,
+          "z": 0.447
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": -1.197,
+          "y": 0.436,
+          "z": -0.109
+        },
+        {
+          "id": "c3",
+          "el": "C",
+          "x": -0.77,
+          "y": -1.043,
+          "z": -0.109
+        },
+        {
+          "id": "c4",
+          "el": "C",
+          "x": 0.77,
+          "y": -1.043,
+          "z": -0.109
+        },
+        {
+          "id": "c5",
+          "el": "C",
+          "x": 1.197,
+          "y": 0.436,
+          "z": -0.109
+        },
+        {
+          "id": "ha1",
+          "el": "H",
+          "x": 0.0,
+          "y": 2.256,
+          "z": 0.079
+        },
+        {
+          "id": "hb1",
+          "el": "H",
+          "x": 0.0,
+          "y": 1.235,
+          "z": 1.537
+        },
+        {
+          "id": "ha2",
+          "el": "H",
+          "x": -1.428,
+          "y": 0.762,
+          "z": -1.123
+        },
+        {
+          "id": "hb2",
+          "el": "H",
+          "x": -2.071,
+          "y": 0.577,
+          "z": 0.527
+        },
+        {
+          "id": "ha3",
+          "el": "H",
+          "x": -1.148,
+          "y": -1.546,
+          "z": -0.999
+        },
+        {
+          "id": "hb3",
+          "el": "H",
+          "x": -1.148,
+          "y": -1.546,
+          "z": 0.781
+        },
+        {
+          "id": "ha4",
+          "el": "H",
+          "x": 1.148,
+          "y": -1.546,
+          "z": -0.999
+        },
+        {
+          "id": "hb4",
+          "el": "H",
+          "x": 1.148,
+          "y": -1.546,
+          "z": 0.781
+        },
+        {
+          "id": "ha5",
+          "el": "H",
+          "x": 1.428,
+          "y": 0.762,
+          "z": -1.123
+        },
+        {
+          "id": "hb5",
+          "el": "H",
+          "x": 2.071,
+          "y": 0.577,
+          "z": 0.527
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "ha1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "hb1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "ha2",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "hb2",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "ha3",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "hb3",
+          "type": "single"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "type": "single"
+        },
+        {
+          "from": "c4",
+          "to": "ha4",
+          "type": "single"
+        },
+        {
+          "from": "c4",
+          "to": "hb4",
+          "type": "single"
+        },
+        {
+          "from": "c5",
+          "to": "c1",
+          "type": "single"
+        },
+        {
+          "from": "c5",
+          "to": "ha5",
+          "type": "single"
+        },
+        {
+          "from": "c5",
+          "to": "hb5",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Drehe den 5-Ring auf die Kante! Ein flaches Fünfeck hätte 10 ungünstige ekliptische H–H-Paare – deshalb klappt ein C-Atom nach oben weg.",
+      "diagnosis": "Briefumschlag-Konformation (sp³): Durch das Ausknicken eines C-Atoms weicht Cyclopentan der Torsionsspannung aus (~103–106°).",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "C",
+          "H",
+          "H",
+          "C"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "C",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "benzen",
+      "level": 3,
+      "name": "Benzen (Benzol)",
+      "formula": "C₆H₆",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "ring",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "Aromatischer 6-Ring (6× CH, sp²)",
+      "conformation": "Streng planar (D₆h, delokalisiertes π-System)",
+      "focusAtomId": "c1",
+      "focusLabel": "Ring-C (Aromat)",
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "120°",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "c6",
+        "c1",
+        "c2"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": false,
+        "isDipole": false,
+        "category": "nonpolar_bonds",
+        "deltaEN": "ΔEN(C–H) = 0,35",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Vollkommen symmetrischer, unpolarer Kohlenwasserstoff → kein Dipol."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 1.39,
+          "y": -0.0,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": 2.48,
+          "y": -0.0,
+          "z": 0.0
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": 0.695,
+          "y": 1.204,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 1.24,
+          "y": 2.148,
+          "z": 0.0
+        },
+        {
+          "id": "c3",
+          "el": "C",
+          "x": -0.695,
+          "y": 1.204,
+          "z": 0.0
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -1.24,
+          "y": 2.148,
+          "z": 0.0
+        },
+        {
+          "id": "c4",
+          "el": "C",
+          "x": -1.39,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": -2.48,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "c5",
+          "el": "C",
+          "x": -0.695,
+          "y": -1.204,
+          "z": 0.0
+        },
+        {
+          "id": "h5",
+          "el": "H",
+          "x": -1.24,
+          "y": -2.148,
+          "z": 0.0
+        },
+        {
+          "id": "c6",
+          "el": "C",
+          "x": 0.695,
+          "y": -1.204,
+          "z": 0.0
+        },
+        {
+          "id": "h6",
+          "el": "H",
+          "x": 1.24,
+          "y": -2.148,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "h3",
+          "type": "single"
+        },
+        {
+          "from": "c4",
+          "to": "h4",
+          "type": "single"
+        },
+        {
+          "from": "c5",
+          "to": "h5",
+          "type": "single"
+        },
+        {
+          "from": "c6",
+          "to": "h6",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "type": "aromatic"
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "type": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "type": "aromatic"
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "type": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "type": "aromatic"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Vergleiche Benzen direkt mit dem Sessel-Cyclohexan: Drehe Benzen auf die Kante – alle 12 Atome liegen perfekt in EINER Ebene!",
+      "diagnosis": "Alle 6 C-Atome sind sp²-hybridisiert (120°, AX₃). Die 6 p-Orbitale bilden das delokalisierte aromatische π-System über alle Bindungen.",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "H",
+          "C",
+          "C"
+        ],
+        "ligandBonds": [
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "C",
+            "bondType": "aromatic"
+          },
+          {
+            "el": "C",
+            "bondType": "aromatic"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "ameisensaeure",
+      "level": 3,
+      "name": "Ameisensäure (Methansäure)",
+      "formula": "HCOOH",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H−C(=O)−OH",
+      "conformation": "syn-planar (Z-Konformation, stabilste Form)",
+      "focusAtomId": "c1",
+      "focusLabel": "Carboxyl-C",
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "124° (O=C–O)",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "o1",
+        "c1",
+        "o2"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(O–H) = 1,2",
+        "netVector": [
+          0.402,
+          0.915,
+          0.0
+        ],
+        "explanation": "Stark polare C=O- und O–H-Bindungen in asymmetrischer Anordnung → starkes Dipolmolekül."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -0.41,
+          "y": 0.051,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": -0.41,
+          "y": 1.261,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -1.335,
+          "y": -0.526,
+          "z": 0.0
+        },
+        {
+          "id": "o2",
+          "el": "O",
+          "x": 0.701,
+          "y": -0.698,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": 1.454,
+          "y": -0.088,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "o1",
+          "type": "double"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "o2",
+          "type": "single"
+        },
+        {
+          "from": "o2",
+          "to": "h2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Fokus auf das Carboxyl-C: 3 Bindungspartner (H, =O, −OH), 0 freie EP → AX₃ (sp²). Alle 5 Atome liegen in einer Ebene!",
+      "diagnosis": "Die syn-Konformation (OH zeigt Richtung C=O) ist ca. 16 kJ/mol stabiler als die anti-Form; C ist sp² (3 σ + 1 π).",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "O",
+          "H",
+          "O"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "double"
+          },
+          {
+            "el": "H",
+            "bondType": "single"
+          },
+          {
+            "el": "O",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "essigsaeure",
+      "level": 3,
+      "name": "Essigsäure (Ethansäure)",
+      "formula": "CH₃COOH",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₃C−C(=O)−OH",
+      "conformation": "syn-planar (COOH) + optimierte CH₃-Stellung",
+      "focusAtomId": "c1",
+      "focusLabel": "Carboxyl-C (C-1)",
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "122° (O=C–O)",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "o1",
+        "c1",
+        "o2"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(O–H) = 1,2",
+        "netVector": [
+          0.702,
+          0.712,
+          0.0
+        ],
+        "explanation": "Asymmetrische, stark polare Carboxylgruppe → ausgeprägtes Dipolmolekül (gut wasserlöslich!)."
+      },
+      "atoms": [
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 0.533,
+          "y": 0.144,
+          "z": -0.0
+        },
+        {
+          "id": "c2",
+          "el": "C",
+          "x": -0.967,
+          "y": 0.144,
+          "z": -0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": 1.138,
+          "y": 1.192,
+          "z": -0.0
+        },
+        {
+          "id": "o2",
+          "el": "O",
+          "x": 1.167,
+          "y": -1.048,
+          "z": -0.0
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": 2.119,
+          "y": -0.863,
+          "z": -0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -1.33,
+          "y": 1.172,
+          "z": -0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -1.33,
+          "y": -0.37,
+          "z": 0.89
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -1.33,
+          "y": -0.37,
+          "z": -0.89
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c2",
+          "to": "c1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "o1",
+          "type": "double"
+        },
+        {
+          "from": "c1",
+          "to": "o2",
+          "type": "single"
+        },
+        {
+          "from": "o2",
+          "to": "h4",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Vergleiche beide C-Atome im 3D-Modell: C-2 links ist tetraedrisch (sp³), das markierte C-1 rechts ist flach (sp²)!",
+      "diagnosis": "Hybridisierungs-Wechsel im selben Molekül: C-1 ist sp² (trigonal-planar, 3 σ + 1 π), direkt neben dem sp³-Methyl-C.",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "C",
+          "O",
+          "O"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "single"
+          },
+          {
+            "el": "O",
+            "bondType": "double"
+          },
+          {
+            "el": "O",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "aceton",
+      "level": 3,
+      "name": "Aceton (Propanon)",
+      "formula": "CH₃COCH₃",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "(H₃C)₂C=O",
+      "conformation": "C₂v-Minimum (je 1 C–H syn zu C=O, sterisch entspannt)",
+      "focusAtomId": "c2",
+      "focusLabel": "Carbonyl-C (C-2)",
+      "axem": {
+        "x": 3,
+        "e": 0,
+        "stericNumber": 3,
+        "code": "AX3"
+      },
+      "electronGeometry": "trigonal-planar",
+      "molecularGeometryId": "trigonal_planar",
+      "molecularGeometryName": "Trigonal-planar",
+      "idealAngle": "120°",
+      "realAngle": "117° (C–C–C)",
+      "angleCategory": "120°",
+      "angleAtoms": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "hybridization": "sp²",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 3,
+        "pi": 1
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(C–O) = 0,9",
+        "netVector": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "explanation": "Die stark polare C=O-Gruppe zeigt senkrecht nach oben → starker Dipol (daher mischbar mit Wasser UND unpolaren Stoffen!)."
+      },
+      "atoms": [
+        {
+          "id": "c2",
+          "el": "C",
+          "x": -0.0,
+          "y": 0.623,
+          "z": 0.0
+        },
+        {
+          "id": "o1",
+          "el": "O",
+          "x": -0.0,
+          "y": 1.843,
+          "z": 0.0
+        },
+        {
+          "id": "c1",
+          "el": "C",
+          "x": -1.287,
+          "y": -0.166,
+          "z": 0.0
+        },
+        {
+          "id": "c3",
+          "el": "C",
+          "x": 1.287,
+          "y": -0.166,
+          "z": 0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -2.134,
+          "y": 0.52,
+          "z": 0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -1.329,
+          "y": -0.794,
+          "z": 0.89
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -1.329,
+          "y": -0.794,
+          "z": -0.89
+        },
+        {
+          "id": "h4",
+          "el": "H",
+          "x": 2.134,
+          "y": 0.52,
+          "z": 0.0
+        },
+        {
+          "id": "h5",
+          "el": "H",
+          "x": 1.329,
+          "y": -0.794,
+          "z": -0.89
+        },
+        {
+          "id": "h6",
+          "el": "H",
+          "x": 1.329,
+          "y": -0.794,
+          "z": 0.89
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c2",
+          "to": "o1",
+          "type": "double"
+        },
+        {
+          "from": "c2",
+          "to": "c1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "h3",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "h4",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "h5",
+          "type": "single"
+        },
+        {
+          "from": "c3",
+          "to": "h6",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "Das markierte mittlere C-Atom trägt 2 Methylgruppen und 1 =O-Atom → AX₃ (trigonal-planar, sp²).",
+      "diagnosis": "Zentrales sp²-Gerüst (C–C(=O)–C liegt komplett in einer Ebene!), flankiert von zwei tetraedrischen sp³-Methylgruppen.",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "O",
+          "C",
+          "C"
+        ],
+        "ligandBonds": [
+          {
+            "el": "O",
+            "bondType": "double"
+          },
+          {
+            "el": "C",
+            "bondType": "single"
+          },
+          {
+            "el": "C",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "acetonitril",
+      "level": 3,
+      "name": "Acetonitril (Ethannitril)",
+      "formula": "CH₃CN",
+      "charge": 0,
+      "tags": [
+        "oktett",
+        "organik",
+        "konformation",
+        "dipol",
+        "hybridisierung"
+      ],
+      "lewisSummary": "H₃C−C≡N|",
+      "conformation": "C₃v-Symmetrie (Tetraeder + Linear-Stab)",
+      "focusAtomId": "c1",
+      "focusLabel": "Nitril-C (C-1)",
+      "axem": {
+        "x": 2,
+        "e": 0,
+        "stericNumber": 2,
+        "code": "AX2"
+      },
+      "electronGeometry": "linear",
+      "molecularGeometryId": "linear",
+      "molecularGeometryName": "Linear",
+      "idealAngle": "180°",
+      "realAngle": "180° (C–C≡N)",
+      "angleCategory": "180°",
+      "angleAtoms": [
+        "c2",
+        "c1",
+        "n1"
+      ],
+      "hybridization": "sp",
+      "hybridNote": null,
+      "sigmaPi": {
+        "sigma": 2,
+        "pi": 2
+      },
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(C–N) = 0,5",
+        "netVector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Sehr starkes Dipolmolekül entlang der C–C≡N-Achse Richtung Stickstoff (beliebtes polares Lösungsmittel in der HPLC!)."
+      },
+      "atoms": [
+        {
+          "id": "c2",
+          "el": "C",
+          "x": -0.498,
+          "y": 0.0,
+          "z": -0.0
+        },
+        {
+          "id": "c1",
+          "el": "C",
+          "x": 0.962,
+          "y": 0.0,
+          "z": -0.0
+        },
+        {
+          "id": "n1",
+          "el": "N",
+          "x": 2.122,
+          "y": 0.0,
+          "z": -0.0
+        },
+        {
+          "id": "h1",
+          "el": "H",
+          "x": -0.862,
+          "y": 1.028,
+          "z": -0.0
+        },
+        {
+          "id": "h2",
+          "el": "H",
+          "x": -0.862,
+          "y": -0.514,
+          "z": 0.89
+        },
+        {
+          "id": "h3",
+          "el": "H",
+          "x": -0.862,
+          "y": -0.514,
+          "z": -0.89
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c2",
+          "to": "c1",
+          "type": "single"
+        },
+        {
+          "from": "c1",
+          "to": "n1",
+          "type": "triple"
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h2",
+          "type": "single"
+        },
+        {
+          "from": "c2",
+          "to": "h3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "n1",
+          "dx": 1.0,
+          "dy": 0.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Fokus auf C-1: 1 Einfachbindung (zu CH₃) + 1 Dreifachbindung (zu N) → AX₂, exakt 180° linear!",
+      "diagnosis": "Kontrast in einem Molekül: C-2 ist sp³ (109,5°), das markierte C-1 ist sp (180°, 2 σ + 2 π).",
+      "constructorEnabled": false,
+      "centerAtomInfo": {
+        "el": "C",
+        "ligandElements": [
+          "C",
+          "N"
+        ],
+        "ligandBonds": [
+          {
+            "el": "C",
+            "bondType": "single"
+          },
+          {
+            "el": "N",
+            "bondType": "triple"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "pcl5",
+      "level": 3,
+      "name": "Phosphorpentachlorid",
+      "formula": "PCl₅",
+      "charge": 0,
+      "tags": [
+        "oktetterweiterung",
+        "dipol"
+      ],
+      "lewisSummary": "PCl₅ (Gasphase, SZ 5)",
+      "conformation": "Trigonale Bipyramide (D₃h)",
+      "focusAtomId": "p1",
+      "focusLabel": null,
+      "axem": {
+        "x": 5,
+        "e": 0,
+        "stericNumber": 5,
+        "code": "AX5"
+      },
+      "electronGeometry": "trigonal-bipyramidal",
+      "molecularGeometryId": "trigonal_bipyramidal",
+      "molecularGeometryName": "Trigonal-bipyramidal",
+      "idealAngle": "90° / 120°",
+      "realAngle": "90° (ax) / 120° (äq)",
+      "angleCategory": "90° / 120°",
+      "angleAtoms": [
+        "cl1",
+        "p1",
+        "cl3"
+      ],
+      "hybridization": null,
+      "hybridNote": "Bei SZ 5/6 (Oktetterweiterung) gilt d-Orbital-Hybridisierung (sp³d) heute als überholt – entscheidend ist hier das VSEPR-Modell!",
+      "sigmaPi": null,
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(P–Cl) = 1,0",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Sowohl die 2 axialen Cl-Atome (180°) als auch die 3 äquatorialen Cl-Atome (120°) heben sich exakt zu null auf → unpolar!"
+      },
+      "atoms": [
+        {
+          "id": "p1",
+          "el": "P",
+          "x": 0.0,
+          "y": 0.0,
+          "z": -0.0
+        },
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": 0.0,
+          "y": 2.14,
+          "z": -0.0
+        },
+        {
+          "id": "cl2",
+          "el": "Cl",
+          "x": 0.0,
+          "y": -2.14,
+          "z": -0.0
+        },
+        {
+          "id": "cl3",
+          "el": "Cl",
+          "x": 2.02,
+          "y": 0.0,
+          "z": -0.0
+        },
+        {
+          "id": "cl4",
+          "el": "Cl",
+          "x": -1.01,
+          "y": 0.0,
+          "z": 1.749
+        },
+        {
+          "id": "cl5",
+          "el": "Cl",
+          "x": -1.01,
+          "y": 0.0,
+          "z": -1.749
+        }
+      ],
+      "bonds": [
+        {
+          "from": "p1",
+          "to": "cl1",
+          "type": "single"
+        },
+        {
+          "from": "p1",
+          "to": "cl2",
+          "type": "single"
+        },
+        {
+          "from": "p1",
+          "to": "cl3",
+          "type": "single"
+        },
+        {
+          "from": "p1",
+          "to": "cl4",
+          "type": "single"
+        },
+        {
+          "from": "p1",
+          "to": "cl5",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "5 Bindungspartner, 0 freie EP (AX₅): 3 Plätze in der Äquatorebene (120°), 2 axial oben/unten (90°).",
+      "diagnosis": "Wichtig für SZ 5: Äquatoriale Plätze haben mehr Platz (120°) als axiale (90°) – deshalb sind axiale Bindungen sogar etwas länger!",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "P",
+        "ligandElements": [
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl"
+        ],
+        "ligandBonds": [
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          },
+          {
+            "el": "Cl",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "sf4",
+      "level": 3,
+      "name": "Schwefeltetrafluorid",
+      "formula": "SF₄",
+      "charge": 0,
+      "tags": [
+        "oktetterweiterung",
+        "dipol"
+      ],
+      "lewisSummary": "S̈F₄ (4 Bindungen + 1 freies EP)",
+      "conformation": "Wippe / Seesaw (C₂v)",
+      "focusAtomId": "s1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 1,
+        "stericNumber": 5,
+        "code": "AX4E1"
+      },
+      "electronGeometry": "trigonal-bipyramidal",
+      "molecularGeometryId": "seesaw",
+      "molecularGeometryName": "Wippe (Seesaw)",
+      "idealAngle": "90° / 120°",
+      "realAngle": "101,6° / 173°",
+      "angleCategory": "< 120°",
+      "angleAtoms": [
+        "f3",
+        "s1",
+        "f4"
+      ],
+      "hybridization": null,
+      "hybridNote": "Oktetterweiterung (SZ 5): Keine sp³d-Hybridisierung – das freie EP geht zwingend auf einen Äquatorplatz!",
+      "sigmaPi": null,
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(S–F) = 1,4",
+        "netVector": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Weil das freie EP auf einer Seite (äquatorial) sitzt, zeigen alle 4 polaren S–F-Bindungen leicht zur anderen Seite → deutlicher Dipol!"
+      },
+      "atoms": [
+        {
+          "id": "s1",
+          "el": "S",
+          "x": 0.432,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f1",
+          "el": "F",
+          "x": 0.331,
+          "y": 1.647,
+          "z": 0.0
+        },
+        {
+          "id": "f2",
+          "el": "F",
+          "x": 0.331,
+          "y": -1.647,
+          "z": 0.0
+        },
+        {
+          "id": "f3",
+          "el": "F",
+          "x": -0.547,
+          "y": 0.0,
+          "z": 1.201
+        },
+        {
+          "id": "f4",
+          "el": "F",
+          "x": -0.547,
+          "y": 0.0,
+          "z": -1.201
+        }
+      ],
+      "bonds": [
+        {
+          "from": "s1",
+          "to": "f1",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "f2",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "f3",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "f4",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "s1",
+          "dx": 1.0,
+          "dy": 0.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Schwefel (VI. HG): 4 Bindungen zu F + 1 freies EP = SZ 5 (AX₄E₁). Wohin geht das freie EP? Immer äquatorial!",
+      "diagnosis": "Goldene SZ-5-Regel: Das freie EP besetzt den geräumigeren Äquatorplatz (nur zwei 90°-Nachbarn statt drei) → Wippe!",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "S",
+        "ligandElements": [
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "ligandBonds": [
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 1
+      }
+    },
+    {
+      "id": "clf3",
+      "level": 3,
+      "name": "Chlortrifluorid",
+      "formula": "ClF₃",
+      "charge": 0,
+      "tags": [
+        "oktetterweiterung",
+        "dipol"
+      ],
+      "lewisSummary": "ClF₃ (3 Bindungen + 2 freie EP)",
+      "conformation": "T-förmig (C₂v)",
+      "focusAtomId": "cl1",
+      "focusLabel": null,
+      "axem": {
+        "x": 3,
+        "e": 2,
+        "stericNumber": 5,
+        "code": "AX3E2"
+      },
+      "electronGeometry": "trigonal-bipyramidal",
+      "molecularGeometryId": "t_shaped",
+      "molecularGeometryName": "T-förmig",
+      "idealAngle": "90°",
+      "realAngle": "87,5°",
+      "angleCategory": "< 90°",
+      "angleAtoms": [
+        "f1",
+        "cl1",
+        "f2"
+      ],
+      "hybridization": null,
+      "hybridNote": "Oktetterweiterung (SZ 5): Beide freien EP besetzen Äquatorplätze → die 3 Fluoratome bilden ein 'T'!",
+      "sigmaPi": null,
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(Cl–F) = 0,8",
+        "netVector": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Asymmetrische T-Form: Die beiden axialen F heben sich fast auf, aber das mittlere äquatoriale F bleibt unkompensiert → Dipol!"
+      },
+      "atoms": [
+        {
+          "id": "cl1",
+          "el": "Cl",
+          "x": 0.437,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f1",
+          "el": "F",
+          "x": -1.163,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f2",
+          "el": "F",
+          "x": 0.363,
+          "y": 1.698,
+          "z": 0.0
+        },
+        {
+          "id": "f3",
+          "el": "F",
+          "x": 0.363,
+          "y": -1.698,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "cl1",
+          "to": "f1",
+          "type": "single"
+        },
+        {
+          "from": "cl1",
+          "to": "f2",
+          "type": "single"
+        },
+        {
+          "from": "cl1",
+          "to": "f3",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "cl1",
+          "dx": 0.5,
+          "dy": 0.0,
+          "dz": 0.866
+        },
+        {
+          "atomId": "cl1",
+          "dx": 0.5,
+          "dy": 0.0,
+          "dz": -0.866
+        }
+      ],
+      "hint": "Chlor (VII. HG): 3 Bindungen zu F lassen 4 Valenzelektronen (= 2 freie EP) übrig → AX₃E₂ (SZ 5).",
+      "diagnosis": "Beide freien EP sitzen äquatorial (120°-Abstand) und drücken die verbleibenden 3 F-Atome leicht unter 90° zusammen → T-förmig!",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "Cl",
+        "ligandElements": [
+          "F",
+          "F",
+          "F"
+        ],
+        "ligandBonds": [
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 2
+      }
+    },
+    {
+      "id": "xef2",
+      "level": 3,
+      "name": "Xenondifluorid",
+      "formula": "XeF₂",
+      "charge": 0,
+      "tags": [
+        "oktetterweiterung",
+        "dipol"
+      ],
+      "lewisSummary": "XeF₂ (2 Bindungen + 3 freie EP)",
+      "conformation": "Linear mit 3 äquatorialen EP (D∞h)",
+      "focusAtomId": "xe1",
+      "focusLabel": null,
+      "axem": {
+        "x": 2,
+        "e": 3,
+        "stericNumber": 5,
+        "code": "AX2E3"
+      },
+      "electronGeometry": "trigonal-bipyramidal",
+      "molecularGeometryId": "linear",
+      "molecularGeometryName": "Linear",
+      "idealAngle": "180°",
+      "realAngle": "180°",
+      "angleCategory": "180°",
+      "angleAtoms": [
+        "f1",
+        "xe1",
+        "f2"
+      ],
+      "hybridization": null,
+      "hybridNote": "Oktetterweiterung (SZ 5): Alle 3 freien EP bilden einen symmetrischen 120°-Gürtel um den Äquator!",
+      "sigmaPi": null,
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(Xe–F) = 1,4",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Obwohl Xe–F stark polar ist und 3 freie EP vorliegen, stehen die beiden F-Atome exakt bei 180° → unpolar!"
+      },
+      "atoms": [
+        {
+          "id": "xe1",
+          "el": "Xe",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f1",
+          "el": "F",
+          "x": 0.0,
+          "y": 1.98,
+          "z": 0.0
+        },
+        {
+          "id": "f2",
+          "el": "F",
+          "x": 0.0,
+          "y": -1.98,
+          "z": 0.0
+        }
+      ],
+      "bonds": [
+        {
+          "from": "xe1",
+          "to": "f1",
+          "type": "single"
+        },
+        {
+          "from": "xe1",
+          "to": "f2",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "xe1",
+          "dx": 1.0,
+          "dy": 0.0,
+          "dz": 0.0
+        },
+        {
+          "atomId": "xe1",
+          "dx": -0.5,
+          "dy": 0.0,
+          "dz": 0.866
+        },
+        {
+          "atomId": "xe1",
+          "dx": -0.5,
+          "dy": 0.0,
+          "dz": -0.866
+        }
+      ],
+      "hint": "Xenon (VIII. HG): 2 Bindungen + 3 freie EP = SZ 5 (AX₂E₃). Schalte die EP-Brille ein und sieh den 3er-Äquatorring!",
+      "diagnosis": "Einer der schönsten Beweise der VSEPR-Theorie: Alle 3 freien EP gehen in die Äquatorebene → XeF₂ ist kerzengerade (180°)!",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "Xe",
+        "ligandElements": [
+          "F",
+          "F"
+        ],
+        "ligandBonds": [
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 3
+      }
+    },
+    {
+      "id": "sf6",
+      "level": 3,
+      "name": "Schwefelhexafluorid",
+      "formula": "SF₆",
+      "charge": 0,
+      "tags": [
+        "oktetterweiterung",
+        "dipol"
+      ],
+      "lewisSummary": "SF₆ (6 Bindungen, 0 freie EP)",
+      "conformation": "Reguläres Oktaeder (Oh)",
+      "focusAtomId": "s1",
+      "focusLabel": null,
+      "axem": {
+        "x": 6,
+        "e": 0,
+        "stericNumber": 6,
+        "code": "AX6"
+      },
+      "electronGeometry": "oktaedrisch",
+      "molecularGeometryId": "octahedral",
+      "molecularGeometryName": "Oktaedrisch",
+      "idealAngle": "90°",
+      "realAngle": "90°",
+      "angleCategory": "90°",
+      "angleAtoms": [
+        "f1",
+        "s1",
+        "f3"
+      ],
+      "hybridization": null,
+      "hybridNote": "Oktetterweiterung (SZ 6): Keine d-Orbital-Hybridisierung (sp³d² veraltet) – hochsymmetrische 3-Zentren-4-Elektronen-Bindungen.",
+      "sigmaPi": null,
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(S–F) = 1,4",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Alle 6 stark polaren S–F-Bindungen stehen paarweise gegenüber (180°) → perfekte Symmetrie, absolut unpolar (Isoliergas!)."
+      },
+      "atoms": [
+        {
+          "id": "s1",
+          "el": "S",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f1",
+          "el": "F",
+          "x": 1.56,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f2",
+          "el": "F",
+          "x": -1.56,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f3",
+          "el": "F",
+          "x": 0.0,
+          "y": 1.56,
+          "z": 0.0
+        },
+        {
+          "id": "f4",
+          "el": "F",
+          "x": 0.0,
+          "y": -1.56,
+          "z": 0.0
+        },
+        {
+          "id": "f5",
+          "el": "F",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.56
+        },
+        {
+          "id": "f6",
+          "el": "F",
+          "x": 0.0,
+          "y": 0.0,
+          "z": -1.56
+        }
+      ],
+      "bonds": [
+        {
+          "from": "s1",
+          "to": "f1",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "f2",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "f3",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "f4",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "f5",
+          "type": "single"
+        },
+        {
+          "from": "s1",
+          "to": "f6",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [],
+      "hint": "6 gleichwertige Bindungspartner, 0 freie EP am Schwefel → AX₆ (alle Plätze im Oktaeder sind gleichwertig).",
+      "diagnosis": "Alle Nachbarwinkel betragen exakt 90° (gegenüberliegende 180°) → hochsymmetrisch und chemisch extrem träge.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "S",
+        "ligandElements": [
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "ligandBonds": [
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 0
+      }
+    },
+    {
+      "id": "brf5",
+      "level": 3,
+      "name": "Brompentafluorid",
+      "formula": "BrF₅",
+      "charge": 0,
+      "tags": [
+        "oktetterweiterung",
+        "dipol"
+      ],
+      "lewisSummary": "BrF₅ (5 Bindungen + 1 freies EP)",
+      "conformation": "Quadratische Pyramide (C₄v)",
+      "focusAtomId": "br1",
+      "focusLabel": null,
+      "axem": {
+        "x": 5,
+        "e": 1,
+        "stericNumber": 6,
+        "code": "AX5E1"
+      },
+      "electronGeometry": "oktaedrisch",
+      "molecularGeometryId": "square_pyramidal",
+      "molecularGeometryName": "Quadratisch-pyramidal",
+      "idealAngle": "90°",
+      "realAngle": "84,8°",
+      "angleCategory": "< 90°",
+      "angleAtoms": [
+        "f1",
+        "br1",
+        "f2"
+      ],
+      "hybridization": null,
+      "hybridNote": "Oktetterweiterung (SZ 6): Alle 6 Oktaederplätze sind gleichwertig – das 1 freie EP drückt die 4 Basis-F leicht hoch.",
+      "sigmaPi": null,
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": true,
+        "category": "dipole",
+        "deltaEN": "ΔEN(Br–F) = 1,0",
+        "netVector": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "explanation": "Die 4 waagrechten F-Atome heben sich seitlich auf, aber das obere F-Atom (Spitze) bleibt unkompensiert → Dipolmolekül!"
+      },
+      "atoms": [
+        {
+          "id": "br1",
+          "el": "Br",
+          "x": 0.0,
+          "y": -0.389,
+          "z": 0.0
+        },
+        {
+          "id": "f1",
+          "el": "F",
+          "x": 0.0,
+          "y": 1.301,
+          "z": 0.0
+        },
+        {
+          "id": "f2",
+          "el": "F",
+          "x": 1.246,
+          "y": -0.228,
+          "z": 1.246
+        },
+        {
+          "id": "f3",
+          "el": "F",
+          "x": -1.246,
+          "y": -0.228,
+          "z": 1.246
+        },
+        {
+          "id": "f4",
+          "el": "F",
+          "x": -1.246,
+          "y": -0.228,
+          "z": -1.246
+        },
+        {
+          "id": "f5",
+          "el": "F",
+          "x": 1.246,
+          "y": -0.228,
+          "z": -1.246
+        }
+      ],
+      "bonds": [
+        {
+          "from": "br1",
+          "to": "f1",
+          "type": "single"
+        },
+        {
+          "from": "br1",
+          "to": "f2",
+          "type": "single"
+        },
+        {
+          "from": "br1",
+          "to": "f3",
+          "type": "single"
+        },
+        {
+          "from": "br1",
+          "to": "f4",
+          "type": "single"
+        },
+        {
+          "from": "br1",
+          "to": "f5",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "br1",
+          "dx": 0.0,
+          "dy": -1.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Brom (VII. HG): 5 Bindungen zu F + 1 freies EP = SZ 6 (AX₅E₁).",
+      "diagnosis": "Quadratisch-pyramidal: Das freie EP unten beansprucht mehr Raum und staucht den Winkel zur Spitze auf ~85°.",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "Br",
+        "ligandElements": [
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "ligandBonds": [
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 1
+      }
+    },
+    {
+      "id": "xef4",
+      "level": 3,
+      "name": "Xenontetrafluorid",
+      "formula": "XeF₄",
+      "charge": 0,
+      "tags": [
+        "oktetterweiterung",
+        "dipol"
+      ],
+      "lewisSummary": "XeF₄ (4 Bindungen + 2 freie EP)",
+      "conformation": "Quadratisch-planar (D₄h, EP trans)",
+      "focusAtomId": "xe1",
+      "focusLabel": null,
+      "axem": {
+        "x": 4,
+        "e": 2,
+        "stericNumber": 6,
+        "code": "AX4E2"
+      },
+      "electronGeometry": "oktaedrisch",
+      "molecularGeometryId": "square_planar",
+      "molecularGeometryName": "Quadratisch-planar",
+      "idealAngle": "90°",
+      "realAngle": "90°",
+      "angleCategory": "90°",
+      "angleAtoms": [
+        "f1",
+        "xe1",
+        "f2"
+      ],
+      "hybridization": null,
+      "hybridNote": "Oktetterweiterung (SZ 6): Die 2 freien EP weichen maximal (180° trans) aus → die 4 F liegen in einem flachen Quadrat!",
+      "sigmaPi": null,
+      "dipole": {
+        "enabled": true,
+        "polarBonds": true,
+        "isDipole": false,
+        "category": "symmetric_cancel",
+        "deltaEN": "ΔEN(Xe–F) = 1,4",
+        "netVector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "explanation": "Alle 4 polaren Xe–F-Bindungen liegen symmetrisch im Quadrat (90°/180°), und die 2 freien EP stehen gegenüber → unpolar!"
+      },
+      "atoms": [
+        {
+          "id": "xe1",
+          "el": "Xe",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "id": "f1",
+          "el": "F",
+          "x": 1.379,
+          "y": 0.0,
+          "z": 1.379
+        },
+        {
+          "id": "f2",
+          "el": "F",
+          "x": -1.379,
+          "y": 0.0,
+          "z": 1.379
+        },
+        {
+          "id": "f3",
+          "el": "F",
+          "x": -1.379,
+          "y": 0.0,
+          "z": -1.379
+        },
+        {
+          "id": "f4",
+          "el": "F",
+          "x": 1.379,
+          "y": 0.0,
+          "z": -1.379
+        }
+      ],
+      "bonds": [
+        {
+          "from": "xe1",
+          "to": "f1",
+          "type": "single"
+        },
+        {
+          "from": "xe1",
+          "to": "f2",
+          "type": "single"
+        },
+        {
+          "from": "xe1",
+          "to": "f3",
+          "type": "single"
+        },
+        {
+          "from": "xe1",
+          "to": "f4",
+          "type": "single"
+        }
+      ],
+      "lonePairs": [
+        {
+          "atomId": "xe1",
+          "dx": 0.0,
+          "dy": 1.0,
+          "dz": 0.0
+        },
+        {
+          "atomId": "xe1",
+          "dx": 0.0,
+          "dy": -1.0,
+          "dz": 0.0
+        }
+      ],
+      "hint": "Xenon (VIII. HG): 4 Bindungen + 2 freie EP = SZ 6 (AX₄E₂). Wie ordnen sich 2 freie EP im Oktaeder an? Gegenüber (180°)!",
+      "diagnosis": "Kontrast zu Methan/CCl₄: Trotz 4 Bindungspartnern ist XeF₄ NICHT tetraedrisch, sondern durch die 2 freien EP quadratisch-planar (90°)!",
+      "constructorEnabled": true,
+      "centerAtomInfo": {
+        "el": "Xe",
+        "ligandElements": [
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "ligandBonds": [
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          },
+          {
+            "el": "F",
+            "bondType": "single"
+          }
+        ],
+        "lonePairs": 2
+      }
+    }
+  ],
+  "errorCards": [
+    {
+      "id": "verr_1",
+      "level": 1,
+      "molId": "h2o",
+      "claim": "Wasser (H₂O) ist ein gerades, lineares Molekül (H–O–H mit 180°).",
+      "isCorrect": false,
+      "errorCategory": "freie_ep",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Die 2 freien Elektronenpaare am Sauerstoff knicken das Molekül ab (104,5°).",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Wasser besitzt Doppelbindungen zwischen H und O.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Wasserstoffatome bilden immer ein Dreieck.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Falsch! Sauerstoff trägt 2 freie Elektronenpaare, die viel Platz brauchen und die beiden O–H-Bindungen auf 104,5° abknicken."
+    },
+    {
+      "id": "verr_2",
+      "level": 1,
+      "molId": "ch4",
+      "claim": "In Methan (CH₄) stehen die vier H-Atome flach im 90°-Kreuz um das C-Atom.",
+      "isCorrect": false,
+      "errorCategory": "raumform",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Im 3D-Raum weichen die 4 Bindungen zum Tetraeder aus (109,5°).",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Methan hat ein freies Elektronenpaar und ist deshalb gewinkelt.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Kohlenstoff kann nur 3 Wasserstoffatome binden.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "2D-Tafel-Falle! Im dreidimensionalen Raum erreichen die 4 Bindungen als Tetraeder den größtmöglichen Abstand von 109,5°."
+    },
+    {
+      "id": "verr_3",
+      "level": 1,
+      "molId": "co2",
+      "claim": "CO₂ ist gewinkelt, weil es zwei Doppelbindungen hat.",
+      "isCorrect": false,
+      "errorCategory": "mehrfachbindung",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Am C-Atom gibt es kein freies Elektronenpaar → die 2 Doppelbindungen stehen gerade (180°).",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "CO₂ hat insgesamt vier Sauerstoffatome am Zentrum.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Doppelbindungen ziehen sich immer zu einem 90°-Winkel zusammen.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Falsch! Jede Doppelbindung zählt räumlich wie eine Bindungsrichtung; ohne freie EP am C bleibt CO₂ kerzengerade (180°)."
+    },
+    {
+      "id": "verr_4",
+      "level": 1,
+      "molId": "nh3",
+      "claim": "Ammoniak (NH₃) ist völlig flach wie ein ebenes Dreieck.",
+      "isCorrect": false,
+      "errorCategory": "freie_ep",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Das freie Elektronenpaar am Stickstoff drückt die 3 H-Atome zu einer Pyramide nach unten.",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Stickstoff hat Doppelbindungen zu allen drei H-Atomen.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Ammoniak ist in Wirklichkeit linear (180°).",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Falsch! Anders als BF₃ trägt Stickstoff 1 freies Elektronenpaar – dadurch entsteht eine dreiseitige Pyramide (107°)."
+    },
+    {
+      "id": "verr_5",
+      "level": 1,
+      "molId": "nh3",
+      "claim": "Ammoniak (NH₃) bildet eine dreiseitige Pyramide mit einem Winkel von ca. 107°.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Das 1 freie Elektronenpaar am Stickstoff drückt den Tetraederwinkel von 109,5° leicht auf 107° zusammen."
+    },
+    {
+      "id": "verr_6",
+      "level": 1,
+      "molId": "so2",
+      "claim": "SO₂ ist im Gegensatz zu CO₂ gewinkelt, weil Schwefel ein freies Elektronenpaar trägt.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Das freie Elektronenpaar am Schwefel knickt SO₂ auf ca. 119° ab und macht es zu einem Dipolmolekül."
+    },
+    {
+      "id": "verr_7",
+      "level": 1,
+      "molId": "bf3",
+      "claim": "Bortrifluorid (BF₃) ist ein völlig flaches, gleichseitiges Dreieck (120°).",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Bor hat 3 Bindungen und kein freies Elektronenpaar → perfekt flach (trigonal-planar, 120°)."
+    },
+    {
+      "id": "verr_8",
+      "level": 1,
+      "molId": "nh4_plus",
+      "claim": "Das Ammonium-Ion (NH₄⁺) hat dieselbe Tetraederform (109,5°) wie Methan.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Vier H-Atome und kein freies Elektronenpaar am Stickstoff ergeben exakt einen Tetraeder."
+    },
+    {
+      "id": "verr_9",
+      "level": 2,
+      "molId": "ccl4",
+      "claim": "Tetrachlormethan (CCl₄) ist wegen der polaren C–Cl-Bindungen ein starkes Dipolmolekül.",
+      "isCorrect": false,
+      "errorCategory": "dipol",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Im symmetrischen Tetraeder heben sich alle vier C–Cl-Dipole exakt zu null auf.",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Die C–Cl-Bindung ist völlig unpolar (ΔEN = 0).",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "CCl₄ trägt zwei freie Elektronenpaare am Kohlenstoff.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Symmetrie-Falle! Polare Bindungen allein genügen nicht – im regulären Tetraeder löschen sich die vier Teil-Dipole gegenseitig aus."
+    },
+    {
+      "id": "verr_10",
+      "level": 2,
+      "molId": "ch2cl2",
+      "claim": "Dichlormethan (CH₂Cl₂) hat eine unpolare trans-Form mit genau gegenüberliegenden Cl-Atomen.",
+      "isCorrect": false,
+      "errorCategory": "dipol",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Im 3D-Tetraeder liegen zwei Ecken immer im 109,5°-Winkel benachbart → immer ein Dipol!",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Dichlormethan enthält eine starre C=C-Doppelbindung.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Chloratome ziehen Elektronen schwächer an als Wasserstoff.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "2D-Falle! Nur auf flachem Papier wirken zwei Cl gegenüberliegend – im 3D-Tetraeder gibt es nur EINE Form von CH₂Cl₂, und die ist polar!"
+    },
+    {
+      "id": "verr_11",
+      "level": 2,
+      "molId": "ethen",
+      "claim": "Um die C=C-Doppelbindung in Ethen sind die beiden CH₂-Gruppen frei drehbar.",
+      "isCorrect": false,
+      "errorCategory": "hybridisierung",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Die π-Bindung blockiert die Drehung → Ethen bleibt starr in einer Ebene.",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Die C-Atome in Ethen sind tetraedrisch (sp³) mit 109,5°-Winkeln.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Wasserstoffatome sind zu schwer zum Drehen.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Falsch! Eine Drehung würde die seitliche Überlappung der p-Orbitale (π-Bindung) aufbrechen – genau deshalb existiert E/Z-Isomerie."
+    },
+    {
+      "id": "verr_12",
+      "level": 2,
+      "molId": "h2o",
+      "claim": "Wasser hat 4 Elektronenpaare am Sauerstoff und ist daher ein Tetraeder-Molekül.",
+      "isCorrect": false,
+      "errorCategory": "geometrie",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Nur alle 4 Elektronenpaare liegen tetraedrisch – die Atome selbst sind gewinkelt (104,5°).",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Sauerstoff hat in Wasser nur 2 Elektronenpaare insgesamt.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Wasser ist trigonal-planar mit 120°-Winkel.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Klassische Verwechslung von Elektronengruppen-Geometrie (tetraedrisch) und Molekülform der Atome (gewinkelt)!"
+    },
+    {
+      "id": "verr_13",
+      "level": 2,
+      "molId": "ethan",
+      "claim": "Ethan ist in der gestaffelten Konformation (60°-Lücke) energieärmer als in der ekliptischen.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Die gestaffelte Anordnung minimiert die Abstoßung der benachbarten C–H-Bindungen (ca. 12 kJ/mol stabiler)."
+    },
+    {
+      "id": "verr_14",
+      "level": 2,
+      "molId": "trans_dce",
+      "claim": "trans-1,2-Dichlorethen ist unpolar, obwohl es zwei polare C–Cl-Bindungen besitzt.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Die beiden antiparallelen C–Cl-Dipolvektoren heben sich durch die Punktsymmetrie exakt auf."
+    },
+    {
+      "id": "verr_15",
+      "level": 2,
+      "molId": "so4_2minus",
+      "claim": "Das Sulfat-Ion (SO₄²⁻) bildet einen räumlichen Tetraeder (109,5°).",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Vier Sauerstoff-Nachbarn und 0 freie EP am Schwefel ergeben AX₄ → Tetraeder."
+    },
+    {
+      "id": "verr_16",
+      "level": 2,
+      "molId": "ethin",
+      "claim": "Ethin (C₂H₂) ist sp-hybridisiert und daher mit 180° völlig linear.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Jedes C-Atom hat 2 Nachbarn (AX₂ → sp): 2 σ-Bindungen auf einer Linie plus 2 π-Bindungen."
+    },
+    {
+      "id": "verr_17",
+      "level": 3,
+      "molId": "cyclohexan",
+      "claim": "Cyclohexan bildet wie Benzen einen flachen, planaren Sechsring mit 120°-Winkeln.",
+      "isCorrect": false,
+      "errorCategory": "konformation",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Alle C-Atome sind sp³-hybridisiert (109,5°) → der Ring knickt zur spannungsfreien Sesselform ab.",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Cyclohexan enthält drei konjugierte Doppelbindungen.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Cyclohexan ist ein fünfgliedriger Ring in Briefumschlag-Form.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Falsch! Nur Benzen (sp²) ist flach – Cyclohexan (sp³) bildet die spannungsfreie Sesselkonformation mit exakten 109,5°-Winkeln!"
+    },
+    {
+      "id": "verr_18",
+      "level": 3,
+      "molId": "sf4",
+      "claim": "In SF₄ besetzt das freie Elektronenpaar eine axiale Position der trigonalen Bipyramide.",
+      "isCorrect": false,
+      "errorCategory": "sz5_regel",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Bei SZ 5 gehen freie EP immer auf den geräumigeren Äquatorplatz (120° statt 90°) → Wippe.",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Schwefel besitzt in SF₄ überhaupt kein freies Elektronenpaar.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "SF₄ hat die sterische Zahl 6 (Oktaeder).",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Goldene SZ-5-Regel: Äquatorial gibt es nur zwei 90°-Nachbarn (statt drei axial) – deshalb geht das freie EP immer äquatorial!"
+    },
+    {
+      "id": "verr_19",
+      "level": 3,
+      "molId": "xef4",
+      "claim": "XeF₄ hat 4 Fluor-Nachbarn und ist daher wie Methan tetraedrisch.",
+      "isCorrect": false,
+      "errorCategory": "geometrie",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Xenon trägt zusätzlich 2 freie EP in trans-Stellung (SZ 6) → quadratisch-planar (90°).",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "XeF₄ hat die sterische Zahl 5 und ist daher eine Wippe.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Fluoratome können nie in einer Ebene liegen.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Falsch! Mit 4 Bindungen + 2 freien EP (AX₄E₂, SZ 6) weichen die beiden freien EP auf 180° aus → quadratisch-planar!"
+    },
+    {
+      "id": "verr_20",
+      "level": 3,
+      "molId": "essigsaeure",
+      "claim": "In Essigsäure (CH₃COOH) sind beide Kohlenstoffatome sp³-hybridisiert.",
+      "isCorrect": false,
+      "errorCategory": "hybridisierung",
+      "correctionOptions": [
+        {
+          "id": "a",
+          "text": "Das Carboxyl-C (C=O) hat nur 3 Bindungspartner (AX₃) und ist daher sp²-hybridisiert.",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Beide Kohlenstoffatome sind wegen der O-Atome sp-hybridisiert.",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Nur das Methyl-C ist flach (sp²), die COOH-Gruppe ist tetraedrisch.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Falsch! Essigsäure zeigt den Hybridisierungs-Wechsel im selben Molekül: Methyl-C = sp³ (tetraedrisch), Carboxyl-C = sp² (trigonal-planar)."
+    },
+    {
+      "id": "verr_21",
+      "level": 3,
+      "molId": "cyclopentan",
+      "claim": "Cyclopentan faltet sich zur Briefumschlag-Konformation, um Torsionsspannung abzubauen.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Ein flaches Fünfeck hätte 10 ungünstige ekliptische H–H-Wechselwirkungen; das ausgeknickte C-Atom entspannt den Ring."
+    },
+    {
+      "id": "verr_22",
+      "level": 3,
+      "molId": "acetonitril",
+      "claim": "In Acetonitril (CH₃CN) ist ein C-Atom sp³- und das andere sp-hybridisiert.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Das Methyl-C bildet einen Tetraeder (sp³, 109,5°), das Nitril-C der C≡N-Gruppe ist linear (sp, 180°, 2 σ + 2 π)."
+    },
+    {
+      "id": "verr_23",
+      "level": 3,
+      "molId": "xef2",
+      "claim": "XeF₂ ist trotz dreier freier Elektronenpaare am Xenon exakt linear (180°) und unpolar.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Alle 3 freien EP bilden einen symmetrischen 120°-Äquatorgürtel, sodass die beiden F-Atome exakt bei 180° stehen."
+    },
+    {
+      "id": "verr_24",
+      "level": 3,
+      "molId": "benzen",
+      "claim": "Benzen (C₆H₆) ist wegen seiner sechs sp²-C-Atome streng planar (120°) und unpolar.",
+      "isCorrect": true,
+      "errorCategory": null,
+      "correctionOptions": [],
+      "explanation": "Korrekt! Alle 12 Atome liegen in einer Ebene – perfekter 3D-Kontrast zur Sesselform von Cyclohexan!"
+    }
+  ]
+}

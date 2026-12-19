@@ -1,0 +1,40 @@
+{
+  "id": "./",
+  "name": "MOLEKÜL-COACH",
+  "short_name": "MolekülCoach",
+  "description": "3D-Chemie-Trainer (SEK 2) für VSEPR-Molekülgeometrie, freie Elektronenpaare, Bindungswinkel, Dipolmomente, Hybridisierung und Konformationen.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "lang": "de-AT",
+  "categories": ["education", "science"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

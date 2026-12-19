@@ -1,0 +1,6 @@
+{
+  "name": "MOLEKÜL-COACH",
+  "description": "Mobile-First Chemie-Trainer (SEK 2) für räumlichen Molekülbau (VSEPR), freie Elektronenpaare, Bindungswinkel, 3D-Dipolmomente, Hybridisierung und Konformationen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
